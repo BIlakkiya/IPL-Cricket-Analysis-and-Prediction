@@ -1,0 +1,2188 @@
+match_id,batting_team,total_runs,legal_balls,run_rate
+335982,Kolkata Knight Riders,222,120,11.1
+335982,Royal Challengers Bangalore,82,91,5.406593406593407
+335983,Chennai Super Kings,240,120,12.0
+335983,Kings XI Punjab,207,120,10.35
+335984,Delhi Daredevils,132,91,8.703296703296704
+335984,Rajasthan Royals,129,120,6.45
+335985,Mumbai Indians,165,120,8.25
+335985,Royal Challengers Bangalore,166,118,8.440677966101694
+335986,Deccan Chargers,110,112,5.892857142857142
+335986,Kolkata Knight Riders,112,114,5.894736842105263
+335987,Kings XI Punjab,166,119,8.369747899159664
+335987,Rajasthan Royals,168,109,9.247706422018348
+335988,Deccan Chargers,142,120,7.1
+335988,Delhi Daredevils,143,78,11.0
+335989,Chennai Super Kings,208,120,10.4
+335989,Mumbai Indians,202,120,10.1
+335990,Deccan Chargers,214,120,10.7
+335990,Rajasthan Royals,217,119,10.941176470588236
+335991,Kings XI Punjab,182,120,9.1
+335991,Mumbai Indians,116,120,5.8
+335992,Rajasthan Royals,138,103,8.03883495145631
+335992,Royal Challengers Bangalore,135,120,6.75
+335993,Chennai Super Kings,152,102,8.941176470588236
+335993,Kolkata Knight Riders,147,120,7.35
+335994,Deccan Chargers,155,73,12.73972602739726
+335994,Mumbai Indians,154,120,7.7
+335995,Delhi Daredevils,158,120,7.9
+335995,Kings XI Punjab,162,117,8.307692307692308
+335996,Chennai Super Kings,178,120,8.9
+335996,Royal Challengers Bangalore,165,118,8.389830508474576
+335997,Kolkata Knight Riders,137,120,6.85
+335997,Mumbai Indians,138,112,7.392857142857142
+335998,Delhi Daredevils,191,120,9.55
+335998,Royal Challengers Bangalore,181,120,9.05
+335999,Deccan Chargers,164,120,8.2
+335999,Kings XI Punjab,167,113,8.867256637168142
+336000,Kolkata Knight Riders,151,115,7.878260869565217
+336000,Rajasthan Royals,196,120,9.8
+336001,Chennai Super Kings,169,120,8.45
+336001,Delhi Daredevils,172,114,9.052631578947368
+336002,Deccan Chargers,165,120,8.25
+336002,Royal Challengers Bangalore,171,114,9.0
+336003,Kings XI Punjab,178,120,8.9
+336003,Kolkata Knight Riders,169,120,8.45
+336004,Delhi Daredevils,133,113,7.061946902654868
+336004,Mumbai Indians,162,120,8.1
+336005,Chennai Super Kings,109,114,5.7368421052631575
+336005,Rajasthan Royals,110,86,7.674418604651162
+336006,Kings XI Punjab,127,110,6.927272727272728
+336006,Royal Challengers Bangalore,126,116,6.517241379310345
+336007,Chennai Super Kings,144,120,7.2
+336007,Deccan Chargers,148,108,8.222222222222221
+336008,Mumbai Indians,104,91,6.857142857142858
+336008,Rajasthan Royals,103,98,6.306122448979592
+336009,Chennai Super Kings,188,120,9.4
+336009,Delhi Daredevils,187,120,9.35
+336010,Kolkata Knight Riders,129,96,8.0625
+336010,Royal Challengers Bangalore,124,96,7.75
+336011,Deccan Chargers,140,120,7.0
+336011,Rajasthan Royals,141,96,8.8125
+336012,Mumbai Indians,126,96,7.875
+336012,Royal Challengers Bangalore,122,108,6.777777777777778
+336013,Chennai Super Kings,181,120,9.05
+336013,Kings XI Punjab,163,120,8.15
+336014,Deccan Chargers,181,120,9.05
+336014,Kolkata Knight Riders,204,120,10.2
+336015,Delhi Daredevils,156,120,7.8
+336015,Rajasthan Royals,159,114,8.368421052631579
+336016,Kings XI Punjab,144,94,9.191489361702128
+336016,Royal Challengers Bangalore,143,120,7.15
+336017,Delhi Daredevils,110,107,6.168224299065421
+336017,Kolkata Knight Riders,133,120,6.65
+336018,Chennai Super Kings,156,120,7.8
+336018,Mumbai Indians,158,83,11.421686746987952
+336019,Kings XI Punjab,221,120,11.05
+336019,Rajasthan Royals,180,120,9.0
+336020,Deccan Chargers,182,120,9.1
+336020,Delhi Daredevils,194,120,9.7
+336021,Kolkata Knight Riders,67,92,4.369565217391304
+336021,Mumbai Indians,68,33,12.363636363636363
+336022,Delhi Daredevils,118,66,10.727272727272727
+336022,Kings XI Punjab,94,48,11.75
+336023,Rajasthan Royals,197,120,9.85
+336023,Royal Challengers Bangalore,132,120,6.6
+336024,Deccan Chargers,153,120,7.65
+336024,Mumbai Indians,178,120,8.9
+336025,Chennai Super Kings,55,48,6.875
+336025,Kolkata Knight Riders,149,120,7.45
+336026,Delhi Daredevils,158,110,8.618181818181819
+336026,Royal Challengers Bangalore,154,120,7.7
+336027,Kolkata Knight Riders,147,120,7.35
+336027,Rajasthan Royals,150,99,9.090909090909092
+336028,Kings XI Punjab,189,120,9.45
+336028,Mumbai Indians,188,120,9.4
+336029,Chennai Super Kings,112,120,5.6
+336029,Royal Challengers Bangalore,126,120,6.3
+336031,Deccan Chargers,175,120,8.75
+336031,Kings XI Punjab,178,117,9.128205128205128
+336032,Delhi Daredevils,179,119,9.025210084033613
+336032,Mumbai Indians,176,120,8.8
+336033,Chennai Super Kings,201,120,10.05
+336033,Rajasthan Royals,211,120,10.55
+336034,Deccan Chargers,153,120,7.65
+336034,Royal Challengers Bangalore,156,120,7.8
+336035,Kings XI Punjab,174,120,8.7
+336035,Kolkata Knight Riders,175,118,8.898305084745763
+336036,Mumbai Indians,145,120,7.25
+336036,Rajasthan Royals,146,120,7.3
+336037,Chennai Super Kings,148,116,7.655172413793104
+336037,Deccan Chargers,147,120,7.35
+336038,Delhi Daredevils,87,97,5.381443298969072
+336038,Rajasthan Royals,192,120,9.6
+336039,Chennai Super Kings,116,89,7.820224719101123
+336039,Kings XI Punjab,112,120,5.6
+336040,Chennai Super Kings,163,120,8.15
+336040,Rajasthan Royals,164,120,8.2
+392181,Chennai Super Kings,146,120,7.3
+392181,Mumbai Indians,165,120,8.25
+392182,Rajasthan Royals,58,91,3.8241758241758244
+392182,Royal Challengers Bangalore,133,120,6.65
+392183,Delhi Daredevils,58,29,12.0
+392183,Kings XI Punjab,104,72,8.666666666666666
+392184,Deccan Chargers,104,79,7.89873417721519
+392184,Kolkata Knight Riders,101,118,5.135593220338983
+392185,Chennai Super Kings,179,120,8.95
+392185,Royal Challengers Bangalore,87,92,5.673913043478261
+392186,Kings XI Punjab,158,120,7.9
+392186,Kolkata Knight Riders,79,56,8.464285714285714
+392188,Deccan Chargers,184,120,9.2
+392188,Royal Challengers Bangalore,160,120,8.0
+392189,Chennai Super Kings,180,120,9.0
+392189,Delhi Daredevils,189,120,9.45
+392190,Kolkata Knight Riders,165,126,7.857142857142857
+392190,Rajasthan Royals,168,124,8.129032258064516
+392191,Kings XI Punjab,173,114,9.105263157894736
+392191,Royal Challengers Bangalore,168,120,8.4
+392192,Deccan Chargers,168,120,8.4
+392192,Mumbai Indians,156,120,7.8
+392194,Delhi Daredevils,150,116,7.758620689655173
+392194,Royal Challengers Bangalore,149,120,7.45
+392195,Kings XI Punjab,139,120,6.95
+392195,Rajasthan Royals,112,120,5.6
+392196,Chennai Super Kings,165,120,8.25
+392196,Deccan Chargers,169,117,8.666666666666666
+392197,Kolkata Knight Riders,95,92,6.195652173913043
+392197,Mumbai Indians,187,120,9.35
+392198,Delhi Daredevils,143,120,7.15
+392198,Rajasthan Royals,147,112,7.874999999999999
+392199,Kolkata Knight Riders,139,120,6.95
+392199,Royal Challengers Bangalore,143,119,7.2100840336134455
+392200,Kings XI Punjab,119,120,5.95
+392200,Mumbai Indians,116,120,5.8
+392201,Deccan Chargers,148,120,7.4
+392201,Delhi Daredevils,150,112,8.035714285714285
+392202,Chennai Super Kings,164,120,8.2
+392202,Rajasthan Royals,126,117,6.461538461538462
+392203,Kolkata Knight Riders,139,120,6.95
+392203,Mumbai Indians,148,120,7.4
+392204,Kings XI Punjab,137,120,6.85
+392204,Royal Challengers Bangalore,145,120,7.25
+392205,Deccan Chargers,141,120,7.05
+392205,Rajasthan Royals,142,118,7.220338983050847
+392206,Chennai Super Kings,163,120,8.15
+392206,Delhi Daredevils,145,120,7.25
+392207,Kings XI Punjab,154,120,7.7
+392207,Kolkata Knight Riders,153,120,7.65
+392208,Mumbai Indians,149,120,7.45
+392208,Royal Challengers Bangalore,150,109,8.256880733944953
+392209,Chennai Super Kings,178,120,8.9
+392209,Deccan Chargers,100,88,6.818181818181818
+392210,Kings XI Punjab,133,120,6.65
+392210,Rajasthan Royals,211,120,10.55
+392211,Delhi Daredevils,157,114,8.263157894736842
+392211,Kolkata Knight Riders,154,120,7.7
+392212,Deccan Chargers,145,120,7.25
+392212,Mumbai Indians,126,120,6.3
+392213,Rajasthan Royals,107,90,7.133333333333334
+392213,Royal Challengers Bangalore,105,120,5.25
+392214,Chennai Super Kings,185,108,10.277777777777779
+392214,Kings XI Punjab,174,108,9.666666666666666
+392215,Delhi Daredevils,118,113,6.265486725663717
+392215,Mumbai Indians,116,120,5.8
+392216,Deccan Chargers,168,120,8.4
+392216,Kings XI Punjab,169,119,8.521008403361344
+392217,Chennai Super Kings,141,110,7.690909090909091
+392217,Rajasthan Royals,140,120,7.0
+392218,Mumbai Indians,157,120,7.85
+392218,Royal Challengers Bangalore,141,120,7.05
+392219,Delhi Daredevils,125,103,7.281553398058252
+392219,Kolkata Knight Riders,123,120,6.15
+392220,Deccan Chargers,166,120,8.3
+392220,Rajasthan Royals,113,117,5.794871794871795
+392221,Kolkata Knight Riders,173,120,8.65
+392221,Royal Challengers Bangalore,176,116,9.10344827586207
+392222,Kings XI Punjab,119,120,5.95
+392222,Mumbai Indians,122,98,7.469387755102042
+392223,Deccan Chargers,161,118,8.186440677966102
+392223,Delhi Daredevils,173,120,8.65
+392224,Chennai Super Kings,129,118,6.5593220338983045
+392224,Royal Challengers Bangalore,132,118,6.711864406779661
+392225,Mumbai Indians,143,119,7.2100840336134455
+392225,Rajasthan Royals,145,120,7.25
+392226,Delhi Daredevils,120,120,6.0
+392226,Kings XI Punjab,123,115,6.4173913043478255
+392227,Chennai Super Kings,151,115,7.878260869565217
+392227,Mumbai Indians,147,120,7.35
+392228,Deccan Chargers,166,120,8.3
+392228,Kolkata Knight Riders,160,120,8.0
+392229,Deccan Chargers,133,120,6.65
+392229,Kings XI Punjab,134,120,6.7
+392230,Delhi Daredevils,150,120,7.5
+392230,Rajasthan Royals,136,120,6.8
+392231,Chennai Super Kings,188,120,9.4
+392231,Kolkata Knight Riders,189,120,9.45
+392232,Delhi Daredevils,134,120,6.7
+392232,Royal Challengers Bangalore,135,114,7.105263157894737
+392233,Kolkata Knight Riders,102,117,5.230769230769231
+392233,Rajasthan Royals,101,120,5.05
+392234,Chennai Super Kings,116,120,5.8
+392234,Kings XI Punjab,92,120,4.6
+392235,Delhi Daredevils,166,105,9.485714285714286
+392235,Mumbai Indians,165,120,8.25
+392236,Deccan Chargers,158,120,7.9
+392236,Royal Challengers Bangalore,170,120,8.5
+392237,Deccan Chargers,154,106,8.716981132075471
+392237,Delhi Daredevils,153,120,7.65
+392238,Chennai Super Kings,146,120,7.3
+392238,Royal Challengers Bangalore,149,113,7.911504424778761
+392239,Deccan Chargers,143,120,7.15
+392239,Royal Challengers Bangalore,137,120,6.85
+419106,Deccan Chargers,150,120,7.5
+419106,Kolkata Knight Riders,161,120,8.05
+419107,Mumbai Indians,212,120,10.6
+419107,Rajasthan Royals,208,120,10.4
+419108,Delhi Daredevils,146,119,7.3613445378151265
+419108,Kings XI Punjab,142,120,7.1
+419109,Kolkata Knight Riders,136,116,7.03448275862069
+419109,Royal Challengers Bangalore,135,120,6.75
+419110,Chennai Super Kings,159,120,7.95
+419110,Deccan Chargers,190,120,9.5
+419111,Delhi Daredevils,142,103,8.271844660194175
+419111,Rajasthan Royals,141,120,7.05
+419112,Kings XI Punjab,203,120,10.15
+419112,Royal Challengers Bangalore,204,113,10.831858407079647
+419113,Chennai Super Kings,164,120,8.2
+419113,Kolkata Knight Riders,109,116,5.637931034482759
+419114,Delhi Daredevils,120,99,7.2727272727272725
+419114,Mumbai Indians,218,120,10.9
+419115,Rajasthan Royals,92,119,4.638655462184874
+419115,Royal Challengers Bangalore,93,64,8.71875
+419116,Chennai Super Kings,190,115,9.91304347826087
+419116,Delhi Daredevils,185,120,9.25
+419117,Deccan Chargers,170,120,8.5
+419117,Kings XI Punjab,164,120,8.2
+419118,Kolkata Knight Riders,134,120,6.7
+419118,Rajasthan Royals,168,120,8.4
+419119,Mumbai Indians,151,120,7.55
+419119,Royal Challengers Bangalore,155,115,8.08695652173913
+419120,Deccan Chargers,171,120,8.55
+419120,Delhi Daredevils,161,120,8.05
+419121,Chennai Super Kings,145,125,6.96
+419121,Kings XI Punjab,146,124,7.064516129032258
+419122,Kolkata Knight Riders,155,120,7.75
+419122,Mumbai Indians,156,111,8.432432432432432
+419123,Chennai Super Kings,135,120,6.75
+419123,Royal Challengers Bangalore,171,120,8.55
+419124,Kings XI Punjab,152,115,7.930434782608695
+419124,Rajasthan Royals,183,120,9.15
+419125,Chennai Super Kings,180,120,9.0
+419125,Mumbai Indians,181,114,9.526315789473685
+419126,Deccan Chargers,148,120,7.4
+419126,Rajasthan Royals,151,94,9.638297872340425
+419127,Kings XI Punjab,144,120,7.2
+419127,Kolkata Knight Riders,183,120,9.15
+419128,Delhi Daredevils,183,120,9.15
+419128,Royal Challengers Bangalore,166,120,8.3
+419129,Chennai Super Kings,160,120,8.0
+419129,Rajasthan Royals,177,120,8.85
+419130,Deccan Chargers,131,106,7.415094339622641
+419130,Mumbai Indians,172,120,8.6
+419131,Delhi Daredevils,177,120,8.85
+419131,Kolkata Knight Riders,137,120,6.85
+419132,Kings XI Punjab,163,120,8.15
+419132,Mumbai Indians,164,117,8.41025641025641
+419133,Chennai Super Kings,162,113,8.601769911504425
+419133,Royal Challengers Bangalore,161,120,8.05
+419134,Delhi Daredevils,188,120,9.4
+419134,Rajasthan Royals,121,106,6.849056603773584
+419135,Deccan Chargers,157,120,7.85
+419135,Kolkata Knight Riders,181,120,9.05
+419136,Kings XI Punjab,181,120,9.05
+419136,Royal Challengers Bangalore,184,115,9.6
+419137,Chennai Super Kings,246,120,12.3
+419137,Rajasthan Royals,223,120,11.15
+419138,Deccan Chargers,115,110,6.272727272727273
+419138,Mumbai Indians,178,120,8.9
+419139,Kings XI Punjab,204,110,11.127272727272729
+419139,Kolkata Knight Riders,200,120,10.0
+419140,Delhi Daredevils,184,120,9.2
+419140,Royal Challengers Bangalore,147,120,7.35
+419141,Deccan Chargers,157,119,7.915966386554622
+419141,Rajasthan Royals,159,119,8.016806722689076
+419142,Chennai Super Kings,165,120,8.25
+419142,Mumbai Indians,141,120,7.05
+419143,Kings XI Punjab,153,120,7.65
+419143,Rajasthan Royals,157,90,10.466666666666667
+419144,Delhi Daredevils,167,120,8.35
+419144,Kolkata Knight Riders,181,120,9.05
+419145,Deccan Chargers,186,116,9.620689655172415
+419145,Royal Challengers Bangalore,184,120,9.2
+419146,Kings XI Punjab,158,116,8.172413793103448
+419146,Mumbai Indians,154,120,7.7
+419147,Chennai Super Kings,138,120,6.9
+419147,Deccan Chargers,139,115,7.252173913043478
+419148,Kolkata Knight Riders,160,120,8.0
+419148,Royal Challengers Bangalore,162,103,9.436893203883495
+419149,Delhi Daredevils,111,118,5.6440677966101696
+419149,Kings XI Punjab,112,112,6.0
+419150,Mumbai Indians,174,120,8.7
+419150,Rajasthan Royals,137,120,6.85
+419151,Deccan Chargers,151,120,7.55
+419151,Royal Challengers Bangalore,138,118,7.016949152542373
+419152,Delhi Daredevils,144,120,7.2
+419152,Mumbai Indians,183,120,9.15
+419153,Chennai Super Kings,143,81,10.592592592592593
+419153,Kolkata Knight Riders,139,120,6.95
+419154,Rajasthan Royals,130,120,6.5
+419154,Royal Challengers Bangalore,132,94,8.425531914893618
+419155,Chennai Super Kings,112,121,5.553719008264462
+419155,Delhi Daredevils,113,112,6.053571428571428
+419156,Deccan Chargers,178,115,9.28695652173913
+419156,Kings XI Punjab,174,120,8.7
+419157,Mumbai Indians,191,120,9.55
+419157,Royal Challengers Bangalore,134,120,6.7
+419158,Kolkata Knight Riders,133,97,8.22680412371134
+419158,Rajasthan Royals,132,120,6.6
+419159,Chennai Super Kings,195,118,9.915254237288135
+419159,Kings XI Punjab,192,120,9.6
+419160,Deccan Chargers,145,120,7.25
+419160,Delhi Daredevils,134,120,6.7
+419161,Kolkata Knight Riders,135,105,7.714285714285714
+419161,Mumbai Indians,133,120,6.65
+419162,Mumbai Indians,184,120,9.2
+419162,Royal Challengers Bangalore,149,120,7.45
+419163,Chennai Super Kings,142,120,7.1
+419163,Deccan Chargers,104,116,5.379310344827586
+419164,Deccan Chargers,82,111,4.4324324324324325
+419164,Royal Challengers Bangalore,86,83,6.216867469879518
+419165,Chennai Super Kings,168,120,8.4
+419165,Mumbai Indians,146,120,7.3
+501198,Chennai Super Kings,153,120,7.65
+501198,Kolkata Knight Riders,151,120,7.55
+501199,Deccan Chargers,137,120,6.85
+501199,Rajasthan Royals,141,113,7.486725663716815
+501200,Kochi Tuskers Kerala,161,120,8.05
+501200,Royal Challengers Bangalore,162,112,8.678571428571429
+501201,Delhi Daredevils,95,106,5.377358490566038
+501201,Mumbai Indians,99,101,5.881188118811882
+501202,Kings XI Punjab,112,119,5.647058823529412
+501202,Pune Warriors,113,79,8.582278481012658
+501203,Deccan Chargers,154,120,7.7
+501203,Kolkata Knight Riders,163,120,8.15
+501204,Delhi Daredevils,151,120,7.55
+501204,Rajasthan Royals,152,111,8.216216216216216
+501205,Mumbai Indians,143,111,7.72972972972973
+501205,Royal Challengers Bangalore,140,120,7.0
+501206,Chennai Super Kings,188,120,9.4
+501206,Kings XI Punjab,193,115,10.069565217391304
+501207,Kochi Tuskers Kerala,148,120,7.4
+501207,Pune Warriors,151,113,8.017699115044248
+501208,Deccan Chargers,175,120,8.75
+501208,Royal Challengers Bangalore,142,120,7.1
+501209,Kolkata Knight Riders,160,111,8.64864864864865
+501209,Rajasthan Royals,159,120,7.95
+501210,Kochi Tuskers Kerala,184,114,9.68421052631579
+501210,Mumbai Indians,182,120,9.1
+501211,Chennai Super Kings,183,120,9.15
+501211,Royal Challengers Bangalore,162,120,8.1
+501212,Deccan Chargers,165,120,8.25
+501212,Kings XI Punjab,166,106,9.39622641509434
+501213,Delhi Daredevils,190,116,9.827586206896552
+501213,Pune Warriors,187,120,9.35
+501214,Kolkata Knight Riders,85,83,6.144578313253012
+501214,Rajasthan Royals,81,92,5.282608695652174
+501215,Chennai Super Kings,131,102,7.705882352941177
+501215,Kochi Tuskers Kerala,135,90,9.0
+501216,Deccan Chargers,168,120,8.4
+501216,Delhi Daredevils,152,120,7.6
+501218,Mumbai Indians,124,120,6.2
+501218,Pune Warriors,118,104,6.807692307692308
+501219,Kochi Tuskers Kerala,132,120,6.6
+501219,Kolkata Knight Riders,126,120,6.3
+501220,Kings XI Punjab,195,120,9.75
+501220,Rajasthan Royals,147,120,7.35
+501221,Chennai Super Kings,156,120,7.8
+501221,Mumbai Indians,164,120,8.2
+501222,Kolkata Knight Riders,171,120,8.55
+501222,Royal Challengers Bangalore,175,109,9.633027522935778
+501223,Delhi Daredevils,231,120,11.55
+501223,Kings XI Punjab,202,120,10.1
+501224,Deccan Chargers,135,120,6.75
+501224,Mumbai Indians,172,120,8.6
+501225,Kochi Tuskers Kerala,109,120,5.45
+501225,Rajasthan Royals,111,85,7.835294117647059
+501226,Chennai Super Kings,142,120,7.1
+501226,Pune Warriors,117,120,5.85
+501227,Delhi Daredevils,160,120,8.0
+501227,Royal Challengers Bangalore,161,117,8.256410256410257
+501228,Chennai Super Kings,145,117,7.435897435897436
+501228,Pune Warriors,141,120,7.05
+501229,Deccan Chargers,129,120,6.45
+501229,Kochi Tuskers Kerala,74,99,4.484848484848484
+501230,Delhi Daredevils,131,120,6.55
+501230,Kolkata Knight Riders,148,120,7.4
+501231,Mumbai Indians,94,120,4.7
+501231,Rajasthan Royals,95,109,5.229357798165137
+501232,Pune Warriors,155,120,7.75
+501232,Royal Challengers Bangalore,181,120,9.05
+501233,Delhi Daredevils,157,120,7.85
+501233,Kochi Tuskers Kerala,119,113,6.318584070796461
+501234,Kings XI Punjab,119,120,5.95
+501234,Kolkata Knight Riders,120,104,6.923076923076923
+501235,Pune Warriors,143,120,7.15
+501235,Rajasthan Royals,144,117,7.384615384615385
+501236,Chennai Super Kings,165,120,8.25
+501236,Deccan Chargers,146,120,7.3
+501237,Kings XI Punjab,136,120,6.8
+501237,Mumbai Indians,159,120,7.95
+501238,Delhi Daredevils,140,120,7.0
+501238,Kochi Tuskers Kerala,141,90,9.4
+501239,Deccan Chargers,149,120,7.45
+501239,Kolkata Knight Riders,169,120,8.45
+501240,Chennai Super Kings,149,112,7.982142857142857
+501240,Rajasthan Royals,147,120,7.35
+501241,Mumbai Indians,160,120,8.0
+501241,Pune Warriors,139,120,6.95
+501242,Kochi Tuskers Kerala,156,120,7.8
+501242,Kolkata Knight Riders,139,120,6.95
+501243,Deccan Chargers,175,120,8.75
+501243,Delhi Daredevils,179,114,9.421052631578947
+501244,Kings XI Punjab,120,120,6.0
+501244,Royal Challengers Bangalore,205,120,10.25
+501245,Chennai Super Kings,114,120,5.7
+501245,Kolkata Knight Riders,61,60,6.1
+501246,Delhi Daredevils,146,119,7.3613445378151265
+501246,Mumbai Indians,178,120,8.9
+501247,Kochi Tuskers Kerala,125,120,6.25
+501247,Royal Challengers Bangalore,128,79,9.721518987341772
+501248,Kings XI Punjab,119,120,5.95
+501248,Pune Warriors,120,103,6.990291262135922
+501249,Chennai Super Kings,196,120,9.8
+501249,Rajasthan Royals,133,117,6.82051282051282
+501250,Deccan Chargers,136,120,6.8
+501250,Pune Warriors,137,110,7.4727272727272736
+501251,Kings XI Punjab,163,120,8.15
+501251,Mumbai Indians,87,77,6.779220779220779
+501252,Rajasthan Royals,146,120,7.3
+501252,Royal Challengers Bangalore,151,102,8.882352941176471
+501253,Chennai Super Kings,176,120,8.8
+501253,Delhi Daredevils,158,120,7.9
+501254,Kings XI Punjab,181,113,9.610619469026549
+501254,Kochi Tuskers Kerala,178,120,8.9
+501255,Kolkata Knight Riders,89,78,6.846153846153846
+501255,Royal Challengers Bangalore,105,74,8.513513513513512
+501256,Deccan Chargers,135,120,6.75
+501256,Mumbai Indians,125,120,6.25
+501257,Delhi Daredevils,141,120,7.05
+501257,Kings XI Punjab,170,120,8.5
+501258,Kochi Tuskers Kerala,98,44,13.363636363636363
+501258,Rajasthan Royals,97,111,5.243243243243243
+501259,Deccan Chargers,138,116,7.137931034482759
+501259,Pune Warriors,136,120,6.8
+501260,Kings XI Punjab,232,120,11.6
+501260,Royal Challengers Bangalore,121,102,7.117647058823529
+501261,Chennai Super Kings,152,120,7.6
+501261,Kochi Tuskers Kerala,141,120,7.05
+501262,Kolkata Knight Riders,119,100,7.14
+501262,Pune Warriors,118,120,5.9
+501263,Mumbai Indians,133,120,6.65
+501263,Rajasthan Royals,134,79,10.177215189873419
+501264,Deccan Chargers,198,120,9.9
+501264,Kings XI Punjab,116,114,6.105263157894737
+501265,Delhi Daredevils,56,61,5.508196721311475
+501266,Chennai Super Kings,128,120,6.4
+501266,Royal Challengers Bangalore,129,108,7.166666666666667
+501267,Kolkata Knight Riders,175,120,8.75
+501267,Mumbai Indians,178,120,8.9
+501268,Chennai Super Kings,177,118,9.0
+501268,Royal Challengers Bangalore,175,120,8.75
+501269,Kolkata Knight Riders,147,120,7.35
+501269,Mumbai Indians,148,116,7.655172413793104
+501270,Mumbai Indians,142,120,7.1
+501270,Royal Challengers Bangalore,185,120,9.25
+501271,Chennai Super Kings,205,120,10.25
+501271,Royal Challengers Bangalore,147,120,7.35
+548306,Chennai Super Kings,112,119,5.647058823529412
+548306,Mumbai Indians,115,101,6.831683168316832
+548307,Delhi Daredevils,100,67,8.955223880597016
+548307,Kolkata Knight Riders,97,72,8.083333333333334
+548308,Mumbai Indians,101,120,5.05
+548308,Pune Warriors,129,120,6.45
+548309,Kings XI Punjab,160,120,8.0
+548309,Rajasthan Royals,191,120,9.55
+548310,Delhi Daredevils,137,120,6.85
+548310,Royal Challengers Bangalore,157,120,7.85
+548311,Chennai Super Kings,193,120,9.65
+548311,Deccan Chargers,119,103,6.932038834951456
+548312,Kolkata Knight Riders,142,120,7.1
+548312,Rajasthan Royals,164,120,8.2
+548313,Kings XI Punjab,144,120,7.2
+548313,Pune Warriors,166,120,8.3
+548314,Deccan Chargers,138,120,6.9
+548314,Mumbai Indians,142,120,7.1
+548315,Kolkata Knight Riders,165,120,8.25
+548315,Royal Challengers Bangalore,123,120,6.15
+548316,Chennai Super Kings,110,120,5.5
+548316,Delhi Daredevils,111,80,8.325
+548317,Mumbai Indians,197,120,9.85
+548317,Rajasthan Royals,170,118,8.64406779661017
+548318,Chennai Super Kings,208,120,10.4
+548318,Royal Challengers Bangalore,205,120,10.25
+548319,Kings XI Punjab,116,106,6.566037735849056
+548319,Pune Warriors,115,114,6.052631578947368
+548320,Kolkata Knight Riders,137,116,7.086206896551724
+548320,Rajasthan Royals,131,120,6.55
+548321,Deccan Chargers,157,120,7.85
+548321,Delhi Daredevils,162,115,8.452173913043477
+548322,Chennai Super Kings,155,120,7.75
+548322,Pune Warriors,156,116,8.068965517241379
+548323,Kings XI Punjab,134,120,6.7
+548323,Kolkata Knight Riders,132,120,6.6
+548324,Rajasthan Royals,195,120,9.75
+548324,Royal Challengers Bangalore,136,119,6.857142857142858
+548325,Delhi Daredevils,93,89,6.269662921348314
+548325,Mumbai Indians,92,116,4.758620689655173
+548326,Deccan Chargers,196,120,9.8
+548326,Rajasthan Royals,197,118,10.016949152542372
+548327,Pune Warriors,182,120,9.1
+548327,Royal Challengers Bangalore,186,120,9.3
+548328,Kings XI Punjab,124,120,6.2
+548328,Kolkata Knight Riders,127,99,7.696969696969697
+548329,Deccan Chargers,187,120,9.35
+548329,Delhi Daredevils,193,100,11.579999999999998
+548330,Chennai Super Kings,164,120,8.2
+548330,Pune Warriors,151,120,7.55
+548331,Kings XI Punjab,163,120,8.15
+548331,Royal Challengers Bangalore,166,117,8.512820512820513
+548332,Chennai Super Kings,147,120,7.35
+548332,Rajasthan Royals,146,120,7.3
+548333,Delhi Daredevils,172,120,8.6
+548333,Pune Warriors,192,120,9.6
+548334,Kings XI Punjab,164,117,8.41025641025641
+548334,Mumbai Indians,163,120,8.15
+548335,Deccan Chargers,126,120,6.3
+548335,Kolkata Knight Riders,127,114,6.684210526315789
+548336,Rajasthan Royals,143,120,7.15
+548336,Royal Challengers Bangalore,189,120,9.45
+548337,Delhi Daredevils,148,96,9.25
+548337,Pune Warriors,146,120,7.3
+548339,Kings XI Punjab,168,120,8.4
+548339,Mumbai Indians,171,119,8.6218487394958
+548341,Deccan Chargers,177,120,8.85
+548341,Pune Warriors,159,120,7.95
+548342,Delhi Daredevils,207,120,10.35
+548342,Mumbai Indians,170,120,8.5
+548343,Chennai Super Kings,149,120,7.45
+548343,Kings XI Punjab,156,120,7.8
+548344,Kolkata Knight Riders,190,120,9.5
+548344,Royal Challengers Bangalore,143,120,7.15
+548345,Delhi Daredevils,152,120,7.6
+548345,Rajasthan Royals,151,120,7.55
+548346,Deccan Chargers,100,112,5.357142857142857
+548346,Mumbai Indians,101,109,5.559633027522936
+548347,Chennai Super Kings,139,120,6.95
+548347,Kolkata Knight Riders,140,118,7.11864406779661
+548348,Deccan Chargers,186,120,9.3
+548348,Pune Warriors,173,120,8.65
+548349,Delhi Daredevils,144,92,9.391304347826086
+548349,Rajasthan Royals,141,120,7.05
+548350,Kings XI Punjab,163,119,8.218487394957984
+548350,Royal Challengers Bangalore,158,120,7.9
+548351,Mumbai Indians,120,120,6.0
+548351,Pune Warriors,119,120,5.95
+548352,Chennai Super Kings,160,120,8.0
+548352,Deccan Chargers,150,120,7.5
+548353,Kolkata Knight Riders,150,120,7.5
+548353,Pune Warriors,143,120,7.15
+548354,Kings XI Punjab,134,120,6.7
+548354,Rajasthan Royals,177,120,8.85
+548355,Chennai Super Kings,173,120,8.65
+548355,Mumbai Indians,174,120,8.7
+548356,Deccan Chargers,181,120,9.05
+548356,Royal Challengers Bangalore,185,113,9.823008849557523
+548357,Delhi Daredevils,153,120,7.65
+548357,Kolkata Knight Riders,154,112,8.25
+548358,Pune Warriors,125,120,6.25
+548358,Rajasthan Royals,126,98,7.714285714285714
+548359,Deccan Chargers,145,120,7.25
+548359,Kings XI Punjab,170,120,8.5
+548360,Mumbai Indians,141,120,7.05
+548360,Royal Challengers Bangalore,142,108,7.888888888888889
+548361,Chennai Super Kings,127,109,6.990825688073394
+548361,Rajasthan Royals,126,120,6.3
+548362,Pune Warriors,138,120,6.9
+548362,Royal Challengers Bangalore,173,120,8.65
+548363,Kolkata Knight Riders,155,120,7.75
+548363,Mumbai Indians,182,120,9.1
+548364,Chennai Super Kings,115,92,7.5
+548364,Delhi Daredevils,114,120,5.7
+548365,Pune Warriors,125,120,6.25
+548365,Rajasthan Royals,170,120,8.5
+548366,Deccan Chargers,190,120,9.5
+548366,Kings XI Punjab,194,120,9.7
+548367,Mumbai Indians,173,118,8.796610169491524
+548367,Royal Challengers Bangalore,171,120,8.55
+548368,Chennai Super Kings,160,120,8.0
+548368,Kolkata Knight Riders,158,120,7.9
+548369,Delhi Daredevils,140,114,7.368421052631579
+548369,Kings XI Punjab,136,120,6.8
+548370,Kolkata Knight Riders,140,120,7.0
+548370,Mumbai Indians,108,115,5.634782608695652
+548371,Chennai Super Kings,120,120,6.0
+548371,Kings XI Punjab,123,99,7.454545454545454
+548372,Delhi Daredevils,194,120,9.7
+548372,Royal Challengers Bangalore,215,120,10.75
+548373,Deccan Chargers,128,112,6.857142857142857
+548373,Rajasthan Royals,126,120,6.3
+548374,Delhi Daredevils,145,110,7.909090909090909
+548374,Kings XI Punjab,141,120,7.05
+548375,Kolkata Knight Riders,136,120,6.8
+548375,Pune Warriors,102,120,5.1
+548376,Deccan Chargers,132,120,6.6
+548376,Royal Challengers Bangalore,123,120,6.15
+548377,Mumbai Indians,163,108,9.055555555555555
+548377,Rajasthan Royals,162,120,8.1
+548378,Delhi Daredevils,144,120,7.2
+548378,Kolkata Knight Riders,162,120,8.1
+548379,Chennai Super Kings,187,120,9.35
+548379,Mumbai Indians,149,120,7.45
+548380,Chennai Super Kings,222,120,11.1
+548380,Delhi Daredevils,136,101,8.07920792079208
+548381,Chennai Super Kings,190,120,9.5
+548381,Kolkata Knight Riders,192,118,9.762711864406779
+597998,Delhi Daredevils,128,120,6.4
+597998,Kolkata Knight Riders,129,112,6.910714285714286
+597999,Mumbai Indians,154,120,7.7
+597999,Royal Challengers Bangalore,156,120,7.8
+598000,Pune Warriors,104,113,5.52212389380531
+598000,Sunrisers Hyderabad,126,120,6.3
+598001,Delhi Daredevils,160,120,8.0
+598001,Rajasthan Royals,165,120,8.25
+598002,Chennai Super Kings,139,120,6.95
+598002,Mumbai Indians,148,120,7.4
+598003,Kings XI Punjab,100,74,8.108108108108107
+598003,Pune Warriors,99,120,4.95
+598004,Royal Challengers Bangalore,145,126,6.904761904761905
+598004,Sunrisers Hyderabad,150,126,7.142857142857143
+598005,Kolkata Knight Riders,125,114,6.578947368421052
+598005,Rajasthan Royals,144,120,7.2
+598006,Delhi Daredevils,165,120,8.25
+598006,Mumbai Indians,209,120,10.45
+598007,Chennai Super Kings,139,104,8.01923076923077
+598007,Kings XI Punjab,138,119,6.957983193277311
+598008,Kolkata Knight Riders,154,120,7.7
+598008,Royal Challengers Bangalore,158,105,9.028571428571428
+598009,Pune Warriors,148,112,7.928571428571428
+598009,Rajasthan Royals,145,120,7.25
+598010,Delhi Daredevils,114,120,5.7
+598010,Sunrisers Hyderabad,115,116,5.948275862068966
+598011,Mumbai Indians,183,120,9.15
+598011,Pune Warriors,142,120,7.1
+598012,Chennai Super Kings,166,119,8.369747899159664
+598012,Royal Challengers Bangalore,165,120,8.25
+598013,Kolkata Knight Riders,180,120,9.0
+598013,Sunrisers Hyderabad,132,120,6.6
+598014,Kings XI Punjab,124,113,6.5840707964601775
+598014,Rajasthan Royals,126,116,6.517241379310345
+598015,Chennai Super Kings,135,120,6.75
+598015,Pune Warriors,159,120,7.95
+598016,Kings XI Punjab,157,120,7.85
+598016,Kolkata Knight Riders,153,120,7.65
+598017,Delhi Daredevils,163,126,7.761904761904762
+598017,Royal Challengers Bangalore,167,126,7.9523809523809526
+598018,Pune Warriors,108,114,5.684210526315789
+598018,Sunrisers Hyderabad,119,120,5.95
+598019,Mumbai Indians,92,110,5.0181818181818185
+598019,Rajasthan Royals,179,120,8.95
+598020,Chennai Super Kings,169,120,8.45
+598020,Delhi Daredevils,83,105,4.742857142857143
+598021,Kings XI Punjab,123,120,6.15
+598021,Sunrisers Hyderabad,127,113,6.743362831858407
+598022,Chennai Super Kings,124,115,6.469565217391304
+598022,Kolkata Knight Riders,119,120,5.95
+598023,Rajasthan Royals,117,118,5.949152542372881
+598023,Royal Challengers Bangalore,123,107,6.897196261682243
+598024,Delhi Daredevils,165,102,9.705882352941176
+598024,Mumbai Indians,161,120,8.05
+598025,Kings XI Punjab,186,119,9.378151260504202
+598025,Pune Warriors,185,120,9.25
+598026,Chennai Super Kings,186,119,9.378151260504202
+598026,Rajasthan Royals,185,120,9.25
+598027,Pune Warriors,133,120,6.65
+598027,Royal Challengers Bangalore,263,120,13.15
+598028,Delhi Daredevils,164,120,8.2
+598028,Kings XI Punjab,171,120,8.55
+598029,Kolkata Knight Riders,159,120,7.95
+598029,Mumbai Indians,162,119,8.168067226890757
+598030,Chennai Super Kings,160,118,8.135593220338983
+598030,Sunrisers Hyderabad,159,120,7.95
+598031,Kings XI Punjab,149,120,7.45
+598031,Kolkata Knight Riders,150,110,8.181818181818182
+598032,Rajasthan Royals,146,107,8.186915887850468
+598032,Sunrisers Hyderabad,144,120,7.2
+598033,Mumbai Indians,194,120,9.7
+598033,Royal Challengers Bangalore,136,120,6.8
+598034,Chennai Super Kings,200,120,10.0
+598034,Kolkata Knight Riders,186,120,9.3
+598035,Delhi Daredevils,164,120,8.2
+598035,Pune Warriors,149,120,7.45
+598036,Rajasthan Royals,173,119,8.722689075630253
+598036,Royal Challengers Bangalore,171,120,8.55
+598037,Kings XI Punjab,170,120,8.5
+598037,Mumbai Indians,174,120,8.7
+598038,Chennai Super Kings,164,120,8.2
+598038,Pune Warriors,127,120,6.35
+598039,Mumbai Indians,129,120,6.45
+598039,Sunrisers Hyderabad,130,108,7.222222222222222
+598040,Delhi Daredevils,137,107,7.682242990654206
+598040,Kolkata Knight Riders,136,120,6.8
+598041,Chennai Super Kings,186,120,9.3
+598041,Kings XI Punjab,171,120,8.55
+598042,Pune Warriors,170,120,8.5
+598042,Royal Challengers Bangalore,187,120,9.35
+598043,Kolkata Knight Riders,133,104,7.673076923076923
+598043,Rajasthan Royals,132,120,6.6
+598044,Delhi Daredevils,80,115,4.173913043478261
+598044,Sunrisers Hyderabad,81,83,5.855421686746988
+598045,Kings XI Punjab,176,109,9.688073394495412
+598045,Royal Challengers Bangalore,174,120,8.7
+598046,Chennai Super Kings,79,92,5.1521739130434785
+598046,Mumbai Indians,139,120,6.95
+598047,Pune Warriors,178,120,8.9
+598047,Rajasthan Royals,182,119,9.176470588235295
+598048,Royal Challengers Bangalore,162,106,9.169811320754716
+598048,Sunrisers Hyderabad,161,120,8.05
+598049,Delhi Daredevils,154,120,7.7
+598049,Rajasthan Royals,155,107,8.69158878504673
+598050,Kolkata Knight Riders,105,110,5.7272727272727275
+598050,Mumbai Indians,170,120,8.5
+598051,Chennai Super Kings,223,120,11.15
+598051,Sunrisers Hyderabad,146,120,7.3
+598052,Kings XI Punjab,145,120,7.25
+598052,Rajasthan Royals,147,114,7.7368421052631575
+598053,Kolkata Knight Riders,152,120,7.6
+598053,Pune Warriors,106,117,5.435897435897436
+598054,Delhi Daredevils,179,120,8.95
+598054,Royal Challengers Bangalore,183,120,9.15
+598055,Mumbai Indians,116,113,6.159292035398231
+598055,Pune Warriors,112,120,5.6
+598056,Kings XI Punjab,120,120,6.0
+598056,Sunrisers Hyderabad,150,120,7.5
+598057,Kolkata Knight Riders,116,116,6.0
+598057,Royal Challengers Bangalore,115,120,5.75
+598058,Chennai Super Kings,141,120,7.05
+598058,Rajasthan Royals,144,103,8.388349514563107
+598059,Delhi Daredevils,120,120,6.0
+598059,Kings XI Punjab,121,102,7.117647058823529
+598060,Mumbai Indians,184,117,9.435897435897436
+598060,Sunrisers Hyderabad,178,120,8.9
+598061,Kolkata Knight Riders,163,120,8.15
+598061,Pune Warriors,170,120,8.5
+598062,Chennai Super Kings,168,120,8.4
+598062,Delhi Daredevils,135,120,6.75
+598063,Mumbai Indians,166,120,8.3
+598063,Rajasthan Royals,152,120,7.6
+598064,Kings XI Punjab,194,108,10.777777777777779
+598064,Royal Challengers Bangalore,190,120,9.5
+598065,Rajasthan Royals,113,120,5.65
+598065,Sunrisers Hyderabad,136,120,6.8
+598066,Kings XI Punjab,183,120,9.15
+598066,Mumbai Indians,133,115,6.939130434782609
+598067,Delhi Daredevils,134,120,6.7
+598067,Pune Warriors,172,120,8.6
+598068,Chennai Super Kings,82,48,10.25
+598068,Royal Challengers Bangalore,106,48,13.25
+598069,Kolkata Knight Riders,130,120,6.5
+598069,Sunrisers Hyderabad,132,113,7.008849557522124
+598070,Chennai Super Kings,192,120,9.6
+598070,Mumbai Indians,144,112,7.7142857142857135
+598071,Rajasthan Royals,135,116,6.982758620689656
+598071,Sunrisers Hyderabad,132,120,6.6
+598072,Mumbai Indians,169,119,8.521008403361344
+598072,Rajasthan Royals,165,120,8.25
+598073,Chennai Super Kings,125,120,6.25
+598073,Mumbai Indians,148,120,7.4
+729279,Kolkata Knight Riders,163,120,8.15
+729279,Mumbai Indians,122,120,6.1
+729281,Delhi Daredevils,145,120,7.25
+729281,Royal Challengers Bangalore,146,100,8.76
+729283,Chennai Super Kings,205,120,10.25
+729283,Kings XI Punjab,206,113,10.938053097345133
+729285,Rajasthan Royals,135,117,6.923076923076923
+729285,Sunrisers Hyderabad,133,120,6.65
+729287,Mumbai Indians,115,120,5.75
+729287,Royal Challengers Bangalore,116,105,6.628571428571429
+729289,Delhi Daredevils,167,117,8.564102564102564
+729289,Kolkata Knight Riders,166,120,8.3
+729291,Kings XI Punjab,193,112,10.339285714285714
+729291,Rajasthan Royals,191,120,9.55
+729293,Chennai Super Kings,177,120,8.85
+729293,Delhi Daredevils,84,94,5.361702127659575
+729295,Kings XI Punjab,193,120,9.65
+729295,Sunrisers Hyderabad,121,116,6.258620689655173
+729297,Chennai Super Kings,140,120,7.0
+729297,Rajasthan Royals,133,119,6.705882352941177
+729299,Kolkata Knight Riders,150,120,7.5
+729299,Royal Challengers Bangalore,148,120,7.4
+729301,Delhi Daredevils,180,120,9.0
+729301,Sunrisers Hyderabad,184,120,9.2
+729303,Chennai Super Kings,142,114,7.473684210526316
+729303,Mumbai Indians,141,120,7.05
+729305,Rajasthan Royals,71,78,5.461538461538462
+729305,Royal Challengers Bangalore,70,90,4.666666666666667
+729307,Kings XI Punjab,132,120,6.6
+729307,Kolkata Knight Riders,109,110,5.945454545454546
+729309,Delhi Daredevils,126,114,6.631578947368421
+729309,Mumbai Indians,125,120,6.25
+729311,Chennai Super Kings,146,117,7.487179487179487
+729311,Sunrisers Hyderabad,145,120,7.25
+729313,Kings XI Punjab,127,113,6.743362831858407
+729313,Royal Challengers Bangalore,124,120,6.2
+729315,Kolkata Knight Riders,163,126,7.761904761904762
+729315,Rajasthan Royals,163,126,7.761904761904762
+729317,Mumbai Indians,157,120,7.85
+729317,Sunrisers Hyderabad,172,120,8.6
+733971,Chennai Super Kings,148,102,8.705882352941176
+733971,Kolkata Knight Riders,114,102,6.705882352941177
+733973,Kings XI Punjab,168,120,8.4
+733973,Mumbai Indians,170,115,8.869565217391305
+733975,Delhi Daredevils,152,120,7.6
+733975,Rajasthan Royals,156,111,8.432432432432432
+733977,Royal Challengers Bangalore,158,119,7.966386554621849
+733977,Sunrisers Hyderabad,155,120,7.75
+733979,Kolkata Knight Riders,160,120,8.0
+733979,Rajasthan Royals,170,120,8.5
+733981,Chennai Super Kings,181,118,9.203389830508474
+733981,Delhi Daredevils,178,120,8.9
+733983,Mumbai Indians,187,120,9.35
+733983,Royal Challengers Bangalore,168,120,8.4
+733985,Delhi Daredevils,160,120,8.0
+733985,Kolkata Knight Riders,161,110,8.781818181818183
+733987,Chennai Super Kings,187,120,9.35
+733987,Kings XI Punjab,231,120,11.55
+733989,Rajasthan Royals,102,119,5.142857142857143
+733989,Sunrisers Hyderabad,134,120,6.7
+733991,Kings XI Punjab,198,120,9.9
+733991,Royal Challengers Bangalore,166,120,8.3
+733993,Delhi Daredevils,143,120,7.15
+733993,Sunrisers Hyderabad,44,26,10.153846153846155
+733995,Chennai Super Kings,160,117,8.205128205128204
+733995,Mumbai Indians,157,120,7.85
+733997,Kings XI Punjab,149,120,7.45
+733997,Kolkata Knight Riders,150,108,8.333333333333334
+733999,Rajasthan Royals,191,113,10.141592920353983
+733999,Royal Challengers Bangalore,190,120,9.5
+734001,Mumbai Indians,160,112,8.571428571428571
+734001,Sunrisers Hyderabad,157,120,7.85
+734003,Chennai Super Kings,149,118,7.576271186440677
+734003,Rajasthan Royals,148,120,7.4
+734005,Delhi Daredevils,170,120,8.5
+734005,Royal Challengers Bangalore,186,120,9.3
+734007,Kings XI Punjab,211,112,11.303571428571427
+734007,Sunrisers Hyderabad,205,120,10.25
+734009,Kolkata Knight Riders,142,112,7.607142857142857
+734009,Mumbai Indians,141,120,7.05
+734011,Delhi Daredevils,139,120,6.95
+734011,Rajasthan Royals,201,120,10.05
+734013,Chennai Super Kings,138,120,6.9
+734013,Royal Challengers Bangalore,142,119,7.159663865546219
+734015,Kolkata Knight Riders,146,118,7.423728813559322
+734015,Sunrisers Hyderabad,142,120,7.1
+734017,Mumbai Indians,178,120,8.9
+734017,Rajasthan Royals,153,120,7.65
+734019,Delhi Daredevils,164,120,8.2
+734019,Kings XI Punjab,165,118,8.389830508474576
+734021,Royal Challengers Bangalore,160,120,8.0
+734021,Sunrisers Hyderabad,161,118,8.186440677966102
+734023,Chennai Super Kings,154,120,7.7
+734023,Kolkata Knight Riders,156,108,8.666666666666666
+734025,Kings XI Punjab,156,120,7.8
+734025,Mumbai Indians,159,114,8.368421052631579
+734027,Kolkata Knight Riders,195,120,9.75
+734027,Royal Challengers Bangalore,165,120,8.25
+734029,Chennai Super Kings,185,120,9.25
+734029,Sunrisers Hyderabad,189,118,9.610169491525424
+734031,Delhi Daredevils,158,120,7.9
+734031,Mumbai Indians,173,117,8.871794871794872
+734033,Kings XI Punjab,179,120,8.95
+734033,Rajasthan Royals,163,120,8.15
+734035,Chennai Super Kings,160,106,9.056603773584905
+734035,Royal Challengers Bangalore,154,120,7.7
+734037,Kolkata Knight Riders,161,86,11.232558139534884
+734037,Sunrisers Hyderabad,160,120,8.0
+734039,Delhi Daredevils,115,109,6.330275229357798
+734039,Kings XI Punjab,119,83,8.602409638554217
+734041,Mumbai Indians,195,88,13.295454545454547
+734041,Rajasthan Royals,189,120,9.45
+734043,Kings XI Punjab,135,120,6.75
+734043,Kolkata Knight Riders,163,120,8.15
+734045,Chennai Super Kings,176,112,9.428571428571429
+734045,Mumbai Indians,173,120,8.65
+734047,Chennai Super Kings,202,120,10.1
+734047,Kings XI Punjab,226,120,11.3
+734049,Kings XI Punjab,199,120,9.95
+734049,Kolkata Knight Riders,200,117,10.256410256410257
+829705,Kolkata Knight Riders,170,111,9.18918918918919
+829705,Mumbai Indians,168,120,8.4
+829707,Chennai Super Kings,150,120,7.5
+829707,Delhi Daredevils,149,120,7.45
+829709,Kings XI Punjab,136,120,6.8
+829709,Rajasthan Royals,162,120,8.1
+829711,Chennai Super Kings,209,120,10.45
+829711,Sunrisers Hyderabad,164,120,8.2
+829713,Kolkata Knight Riders,177,120,8.85
+829713,Royal Challengers Bangalore,179,114,9.421052631578947
+829715,Delhi Daredevils,184,120,9.2
+829715,Rajasthan Royals,186,120,9.3
+829717,Kings XI Punjab,177,120,8.85
+829717,Mumbai Indians,159,120,7.95
+829719,Royal Challengers Bangalore,166,119,8.369747899159664
+829719,Sunrisers Hyderabad,172,104,9.923076923076923
+829721,Mumbai Indians,164,120,8.2
+829721,Rajasthan Royals,165,115,8.608695652173912
+829723,Chennai Super Kings,165,120,8.25
+829723,Kolkata Knight Riders,169,119,8.521008403361344
+829725,Delhi Daredevils,169,119,8.521008403361344
+829725,Kings XI Punjab,165,120,8.25
+829727,Rajasthan Royals,131,120,6.55
+829727,Sunrisers Hyderabad,127,120,6.35
+829729,Chennai Super Kings,189,100,11.34
+829729,Mumbai Indians,183,120,9.15
+829731,Delhi Daredevils,167,120,8.35
+829731,Sunrisers Hyderabad,163,120,8.15
+829733,Kings XI Punjab,155,120,7.75
+829733,Kolkata Knight Riders,159,107,8.915887850467291
+829735,Chennai Super Kings,156,120,7.8
+829735,Rajasthan Royals,157,110,8.563636363636364
+829737,Mumbai Indians,209,120,10.45
+829737,Royal Challengers Bangalore,191,120,9.55
+829739,Delhi Daredevils,146,120,7.3
+829739,Kolkata Knight Riders,147,109,8.091743119266054
+829741,Kings XI Punjab,206,126,9.80952380952381
+829741,Rajasthan Royals,197,123,9.609756097560975
+829743,Kolkata Knight Riders,101,72,8.416666666666666
+829743,Sunrisers Hyderabad,176,120,8.8
+829745,Chennai Super Kings,181,120,9.05
+829745,Royal Challengers Bangalore,154,120,7.7
+829747,Delhi Daredevils,190,120,9.5
+829747,Mumbai Indians,153,120,7.65
+829749,Rajasthan Royals,130,120,6.5
+829749,Royal Challengers Bangalore,134,97,8.288659793814432
+829751,Mumbai Indians,157,120,7.85
+829751,Sunrisers Hyderabad,137,120,6.85
+829753,Chennai Super Kings,192,120,9.6
+829753,Kings XI Punjab,95,120,4.75
+829757,Delhi Daredevils,95,110,5.1818181818181825
+829757,Royal Challengers Bangalore,99,63,9.428571428571429
+829759,Kings XI Punjab,130,120,6.5
+829759,Sunrisers Hyderabad,150,120,7.5
+829761,Delhi Daredevils,158,120,7.9
+829761,Kolkata Knight Riders,171,120,8.55
+829763,Royal Challengers Bangalore,200,120,10.0
+829765,Chennai Super Kings,134,120,6.7
+829765,Kolkata Knight Riders,132,120,6.6
+829767,Delhi Daredevils,119,83,8.602409638554217
+829767,Kings XI Punjab,118,120,5.9
+829769,Mumbai Indians,187,120,9.35
+829769,Rajasthan Royals,179,120,8.95
+829771,Kolkata Knight Riders,111,60,11.1
+829771,Royal Challengers Bangalore,115,58,11.896551724137932
+829773,Chennai Super Kings,170,120,8.5
+829773,Sunrisers Hyderabad,192,120,9.6
+829775,Kings XI Punjab,149,120,7.45
+829775,Mumbai Indians,172,120,8.6
+829777,Delhi Daredevils,175,120,8.75
+829777,Rajasthan Royals,189,120,9.45
+829779,Chennai Super Kings,148,120,7.4
+829779,Royal Challengers Bangalore,124,118,6.305084745762711
+829781,Kolkata Knight Riders,167,120,8.35
+829781,Sunrisers Hyderabad,132,120,6.6
+829783,Delhi Daredevils,152,120,7.6
+829783,Mumbai Indians,153,117,7.846153846153846
+829785,Kings XI Punjab,88,82,6.439024390243903
+829785,Royal Challengers Bangalore,226,120,11.3
+829787,Rajasthan Royals,194,120,9.7
+829787,Sunrisers Hyderabad,201,120,10.05
+829789,Chennai Super Kings,158,120,7.9
+829789,Mumbai Indians,159,116,8.224137931034484
+829791,Kings XI Punjab,183,120,9.15
+829791,Kolkata Knight Riders,184,119,9.277310924369749
+829793,Delhi Daredevils,157,120,7.85
+829793,Sunrisers Hyderabad,163,120,8.15
+829795,Mumbai Indians,196,120,9.8
+829795,Royal Challengers Bangalore,235,120,11.75
+829797,Chennai Super Kings,157,120,7.85
+829797,Rajasthan Royals,145,120,7.25
+829799,Kings XI Punjab,180,120,9.0
+829799,Sunrisers Hyderabad,185,120,9.25
+829801,Chennai Super Kings,119,120,5.95
+829801,Delhi Daredevils,120,100,7.199999999999999
+829803,Kings XI Punjab,106,60,10.6
+829803,Royal Challengers Bangalore,84,60,8.4
+829805,Kolkata Knight Riders,166,120,8.3
+829805,Mumbai Indians,171,120,8.55
+829807,Royal Challengers Bangalore,83,35,14.22857142857143
+829807,Sunrisers Hyderabad,135,66,12.272727272727273
+829809,Chennai Super Kings,134,101,7.960396039603961
+829809,Kings XI Punjab,130,120,6.5
+829811,Kolkata Knight Riders,190,120,9.5
+829811,Rajasthan Royals,199,120,9.95
+829813,Delhi Daredevils,187,120,9.35
+829813,Royal Challengers Bangalore,2,7,1.7142857142857142
+829815,Mumbai Indians,114,83,8.240963855421686
+829815,Sunrisers Hyderabad,113,120,5.65
+829817,Chennai Super Kings,162,114,8.526315789473685
+829817,Mumbai Indians,187,120,9.35
+829819,Rajasthan Royals,109,114,5.7368421052631575
+829819,Royal Challengers Bangalore,180,120,9.0
+829821,Chennai Super Kings,140,119,7.058823529411765
+829821,Royal Challengers Bangalore,139,120,6.95
+829823,Chennai Super Kings,161,120,8.05
+829823,Mumbai Indians,202,120,10.1
+980901,Mumbai Indians,121,120,6.05
+980901,Rising Pune Supergiants,126,88,8.590909090909092
+980903,Delhi Daredevils,98,106,5.547169811320754
+980903,Kolkata Knight Riders,99,85,6.988235294117647
+980905,Gujarat Lions,162,106,9.169811320754716
+980905,Kings XI Punjab,161,120,8.05
+980907,Royal Challengers Bangalore,227,120,11.35
+980907,Sunrisers Hyderabad,182,120,9.1
+980909,Kolkata Knight Riders,187,120,9.35
+980909,Mumbai Indians,188,115,9.808695652173913
+980911,Gujarat Lions,164,108,9.11111111111111
+980911,Rising Pune Supergiants,163,120,8.15
+980913,Delhi Daredevils,113,81,8.37037037037037
+980913,Kings XI Punjab,111,120,5.55
+980915,Kolkata Knight Riders,146,110,7.963636363636364
+980915,Sunrisers Hyderabad,142,120,7.1
+980917,Gujarat Lions,147,120,7.35
+980917,Mumbai Indians,143,120,7.15
+980919,Kings XI Punjab,153,112,8.196428571428571
+980919,Rising Pune Supergiants,152,120,7.6
+980921,Delhi Daredevils,192,115,10.017391304347825
+980921,Royal Challengers Bangalore,191,120,9.55
+980923,Mumbai Indians,142,120,7.1
+980923,Sunrisers Hyderabad,145,105,8.285714285714286
+980925,Kings XI Punjab,138,120,6.9
+980925,Kolkata Knight Riders,141,103,8.213592233009708
+980927,Mumbai Indians,171,108,9.5
+980927,Royal Challengers Bangalore,170,120,8.5
+980929,Gujarat Lions,135,120,6.75
+980929,Sunrisers Hyderabad,137,89,9.235955056179774
+980931,Rising Pune Supergiants,172,120,8.6
+980931,Royal Challengers Bangalore,185,120,9.25
+980933,Delhi Daredevils,164,120,8.2
+980933,Mumbai Indians,154,120,7.7
+980935,Kings XI Punjab,143,120,7.15
+980935,Sunrisers Hyderabad,146,107,8.186915887850468
+980937,Gujarat Lions,182,117,9.333333333333334
+980937,Royal Challengers Bangalore,180,120,9.0
+980939,Kolkata Knight Riders,162,117,8.307692307692308
+980939,Rising Pune Supergiants,160,120,8.0
+980941,Kings XI Punjab,164,120,8.2
+980941,Mumbai Indians,189,120,9.45
+980943,Rising Pune Supergiants,94,66,8.545454545454545
+980943,Sunrisers Hyderabad,118,120,5.9
+980945,Delhi Daredevils,171,120,8.55
+980945,Gujarat Lions,172,120,8.6
+980947,Kolkata Knight Riders,174,120,8.7
+980947,Mumbai Indians,178,108,9.88888888888889
+980949,Gujarat Lions,196,120,9.8
+980949,Rising Pune Supergiants,195,120,9.75
+980951,Delhi Daredevils,186,120,9.3
+980951,Kolkata Knight Riders,159,111,8.594594594594595
+980953,Royal Challengers Bangalore,179,120,8.95
+980953,Sunrisers Hyderabad,194,120,9.7
+980955,Gujarat Lions,131,120,6.55
+980955,Kings XI Punjab,154,119,7.764705882352942
+980957,Mumbai Indians,161,111,8.702702702702704
+980957,Rising Pune Supergiants,159,120,7.95
+980959,Kolkata Knight Riders,189,115,9.86086956521739
+980959,Royal Challengers Bangalore,185,120,9.25
+980961,Delhi Daredevils,150,104,8.653846153846155
+980961,Gujarat Lions,149,120,7.45
+980963,Kings XI Punjab,157,120,7.85
+980963,Kolkata Knight Riders,164,120,8.2
+980965,Delhi Daredevils,162,120,8.1
+980965,Rising Pune Supergiants,166,115,8.660869565217391
+980967,Gujarat Lions,126,120,6.3
+980967,Sunrisers Hyderabad,129,114,6.7894736842105265
+980969,Rising Pune Supergiants,191,120,9.55
+980969,Royal Challengers Bangalore,195,117,10.0
+980971,Delhi Daredevils,172,120,8.6
+980971,Kings XI Punjab,181,120,9.05
+980973,Mumbai Indians,92,99,5.575757575757576
+980973,Sunrisers Hyderabad,177,120,8.85
+980975,Gujarat Lions,164,108,9.11111111111111
+980975,Kolkata Knight Riders,158,120,7.9
+980977,Kings XI Punjab,174,120,8.7
+980977,Royal Challengers Bangalore,175,120,8.75
+980979,Rising Pune Supergiants,133,120,6.65
+980979,Sunrisers Hyderabad,137,120,6.85
+980981,Mumbai Indians,153,112,8.196428571428571
+980981,Royal Challengers Bangalore,151,120,7.55
+980983,Delhi Daredevils,150,109,8.256880733944953
+980983,Sunrisers Hyderabad,146,120,7.3
+980985,Kings XI Punjab,127,102,7.470588235294118
+980985,Mumbai Indians,124,120,6.2
+980987,Gujarat Lions,104,112,5.571428571428571
+980987,Royal Challengers Bangalore,248,120,12.4
+980989,Kolkata Knight Riders,66,30,13.2
+980989,Rising Pune Supergiants,103,106,5.830188679245283
+980991,Kings XI Punjab,179,120,8.95
+980991,Sunrisers Hyderabad,180,118,9.152542372881355
+980993,Delhi Daredevils,126,115,6.57391304347826
+980993,Mumbai Indians,206,120,10.3
+980995,Kolkata Knight Riders,183,120,9.15
+980995,Royal Challengers Bangalore,186,112,9.964285714285714
+980997,Delhi Daredevils,121,120,6.05
+980997,Rising Pune Supergiants,76,66,6.909090909090909
+980999,Kings XI Punjab,120,84,8.571428571428571
+980999,Royal Challengers Bangalore,211,90,14.066666666666666
+981001,Gujarat Lions,125,81,9.25925925925926
+981001,Kolkata Knight Riders,124,120,6.2
+981003,Delhi Daredevils,161,120,8.05
+981003,Sunrisers Hyderabad,158,120,7.9
+981005,Kings XI Punjab,172,120,8.6
+981005,Rising Pune Supergiants,173,120,8.65
+981007,Gujarat Lions,173,107,9.700934579439252
+981007,Mumbai Indians,172,120,8.6
+981009,Kolkata Knight Riders,171,120,8.55
+981009,Sunrisers Hyderabad,149,120,7.45
+981011,Delhi Daredevils,138,120,6.9
+981011,Royal Challengers Bangalore,139,109,7.651376146788991
+981013,Gujarat Lions,158,120,7.9
+981013,Royal Challengers Bangalore,159,110,8.672727272727274
+981015,Kolkata Knight Riders,140,120,7.0
+981015,Sunrisers Hyderabad,162,120,8.1
+981017,Gujarat Lions,162,120,8.1
+981017,Sunrisers Hyderabad,163,116,8.431034482758621
+981019,Royal Challengers Bangalore,200,120,10.0
+981019,Sunrisers Hyderabad,208,120,10.4
+1082591,Royal Challengers Bangalore,172,118,8.745762711864407
+1082591,Sunrisers Hyderabad,207,120,10.35
+1082592,Mumbai Indians,184,120,9.2
+1082592,Rising Pune Supergiant,187,119,9.428571428571429
+1082593,Gujarat Lions,183,120,9.15
+1082593,Kolkata Knight Riders,184,89,12.404494382022472
+1082594,Kings XI Punjab,164,114,8.631578947368421
+1082594,Rising Pune Supergiant,163,120,8.15
+1082595,Delhi Daredevils,142,120,7.1
+1082595,Royal Challengers Bangalore,157,120,7.85
+1082596,Gujarat Lions,135,120,6.75
+1082596,Sunrisers Hyderabad,140,93,9.03225806451613
+1082597,Kolkata Knight Riders,178,120,8.9
+1082597,Mumbai Indians,180,119,9.07563025210084
+1082598,Kings XI Punjab,150,87,10.344827586206897
+1082598,Royal Challengers Bangalore,148,120,7.4
+1082599,Delhi Daredevils,205,120,10.25
+1082599,Rising Pune Supergiant,108,97,6.68041237113402
+1082600,Mumbai Indians,159,112,8.517857142857142
+1082600,Sunrisers Hyderabad,158,120,7.9
+1082601,Kings XI Punjab,170,120,8.5
+1082601,Kolkata Knight Riders,171,99,10.363636363636363
+1082602,Mumbai Indians,145,113,7.6991150442477885
+1082602,Royal Challengers Bangalore,142,120,7.1
+1082603,Gujarat Lions,172,108,9.555555555555555
+1082603,Rising Pune Supergiant,171,120,8.55
+1082604,Kolkata Knight Riders,172,120,8.6
+1082604,Sunrisers Hyderabad,155,120,7.75
+1082605,Delhi Daredevils,188,120,9.4
+1082605,Kings XI Punjab,137,120,6.85
+1082606,Gujarat Lions,176,120,8.8
+1082606,Mumbai Indians,177,117,9.076923076923077
+1082607,Rising Pune Supergiant,161,120,8.05
+1082607,Royal Challengers Bangalore,134,120,6.7
+1082608,Delhi Daredevils,168,120,8.4
+1082608,Kolkata Knight Riders,169,119,8.521008403361344
+1082609,Kings XI Punjab,154,118,7.830508474576271
+1082609,Sunrisers Hyderabad,159,120,7.95
+1082610,Gujarat Lions,192,120,9.6
+1082610,Royal Challengers Bangalore,213,120,10.65
+1082611,Delhi Daredevils,176,120,8.8
+1082611,Sunrisers Hyderabad,191,120,9.55
+1082612,Kings XI Punjab,198,120,9.9
+1082612,Mumbai Indians,199,93,12.838709677419354
+1082613,Gujarat Lions,188,110,10.254545454545456
+1082613,Kolkata Knight Riders,187,120,9.35
+1082614,Delhi Daredevils,128,120,6.4
+1082614,Mumbai Indians,142,120,7.1
+1082615,Rising Pune Supergiant,179,120,8.95
+1082615,Sunrisers Hyderabad,176,120,8.8
+1082616,Gujarat Lions,162,120,8.1
+1082616,Kings XI Punjab,188,120,9.4
+1082617,Kolkata Knight Riders,131,117,6.717948717948718
+1082617,Royal Challengers Bangalore,49,58,5.06896551724138
+1082618,Mumbai Indians,157,120,7.85
+1082618,Rising Pune Supergiant,160,120,8.0
+1082620,Kolkata Knight Riders,184,109,10.128440366972477
+1082620,Rising Pune Supergiant,182,120,9.1
+1082621,Gujarat Lions,135,83,9.759036144578312
+1082621,Royal Challengers Bangalore,134,120,6.7
+1082622,Delhi Daredevils,160,120,8.0
+1082622,Kolkata Knight Riders,161,98,9.857142857142858
+1082623,Kings XI Punjab,181,120,9.05
+1082623,Sunrisers Hyderabad,207,120,10.35
+1082624,Rising Pune Supergiant,157,120,7.85
+1082624,Royal Challengers Bangalore,96,120,4.8
+1082625,Gujarat Lions,159,126,7.571428571428571
+1082625,Mumbai Indians,164,125,7.872000000000001
+1082626,Delhi Daredevils,67,103,3.902912621359223
+1082626,Kings XI Punjab,68,47,8.680851063829788
+1082627,Kolkata Knight Riders,161,120,8.05
+1082627,Sunrisers Hyderabad,209,120,10.45
+1082628,Mumbai Indians,165,119,8.319327731092438
+1082628,Royal Challengers Bangalore,162,120,8.1
+1082629,Gujarat Lions,161,119,8.11764705882353
+1082629,Rising Pune Supergiant,167,119,8.420168067226891
+1082630,Delhi Daredevils,189,115,9.86086956521739
+1082630,Sunrisers Hyderabad,185,120,9.25
+1082631,Kolkata Knight Riders,155,120,7.75
+1082631,Rising Pune Supergiant,158,116,8.172413793103448
+1082632,Delhi Daredevils,214,105,12.228571428571428
+1082632,Gujarat Lions,208,120,10.4
+1082633,Kings XI Punjab,138,120,6.9
+1082633,Royal Challengers Bangalore,119,114,6.2631578947368425
+1082634,Rising Pune Supergiant,148,120,7.4
+1082634,Sunrisers Hyderabad,136,120,6.8
+1082635,Delhi Daredevils,66,82,4.829268292682927
+1082635,Mumbai Indians,212,120,10.6
+1082636,Kolkata Knight Riders,159,91,10.483516483516484
+1082636,Royal Challengers Bangalore,158,120,7.9
+1082637,Gujarat Lions,192,118,9.762711864406779
+1082637,Kings XI Punjab,189,120,9.45
+1082638,Mumbai Indians,138,120,6.9
+1082638,Sunrisers Hyderabad,140,110,7.636363636363637
+1082639,Kings XI Punjab,167,120,8.35
+1082639,Kolkata Knight Riders,153,120,7.65
+1082640,Delhi Daredevils,197,118,10.016949152542372
+1082640,Gujarat Lions,195,120,9.75
+1082641,Kings XI Punjab,230,120,11.5
+1082641,Mumbai Indians,223,120,11.15
+1082642,Delhi Daredevils,168,120,8.4
+1082642,Rising Pune Supergiant,161,120,8.05
+1082643,Gujarat Lions,154,116,7.9655172413793105
+1082643,Sunrisers Hyderabad,158,109,8.697247706422019
+1082644,Kolkata Knight Riders,164,120,8.2
+1082644,Mumbai Indians,173,120,8.65
+1082645,Kings XI Punjab,73,95,4.610526315789474
+1082645,Rising Pune Supergiant,78,72,6.5
+1082646,Delhi Daredevils,151,120,7.55
+1082646,Royal Challengers Bangalore,161,120,8.05
+1082647,Mumbai Indians,142,120,7.1
+1082647,Rising Pune Supergiant,162,120,8.1
+1082648,Kolkata Knight Riders,48,32,9.0
+1082648,Sunrisers Hyderabad,128,120,6.4
+1082649,Kolkata Knight Riders,107,113,5.68141592920354
+1082649,Mumbai Indians,111,87,7.655172413793103
+1082650,Mumbai Indians,129,120,6.45
+1082650,Rising Pune Supergiant,128,120,6.4
+1136561,Chennai Super Kings,169,119,8.521008403361344
+1136561,Mumbai Indians,165,120,8.25
+1136562,Delhi Daredevils,166,120,8.3
+1136562,Kings XI Punjab,167,113,8.867256637168142
+1136563,Kolkata Knight Riders,177,113,9.398230088495575
+1136563,Royal Challengers Bangalore,176,120,8.8
+1136564,Rajasthan Royals,125,120,6.25
+1136564,Sunrisers Hyderabad,127,96,7.9375
+1136565,Chennai Super Kings,205,119,10.336134453781513
+1136565,Kolkata Knight Riders,202,120,10.1
+1136566,Delhi Daredevils,60,36,10.0
+1136566,Rajasthan Royals,153,107,8.57943925233645
+1136567,Mumbai Indians,147,120,7.35
+1136567,Sunrisers Hyderabad,151,120,7.55
+1136568,Kings XI Punjab,155,116,8.017241379310345
+1136568,Royal Challengers Bangalore,159,117,8.153846153846153
+1136569,Delhi Daredevils,195,120,9.75
+1136569,Mumbai Indians,194,120,9.7
+1136570,Kolkata Knight Riders,138,120,6.9
+1136570,Sunrisers Hyderabad,139,114,7.315789473684211
+1136571,Rajasthan Royals,217,120,10.85
+1136571,Royal Challengers Bangalore,198,120,9.9
+1136572,Chennai Super Kings,193,120,9.65
+1136572,Kings XI Punjab,197,120,9.85
+1136573,Delhi Daredevils,129,86,9.0
+1136573,Kolkata Knight Riders,200,120,10.0
+1136574,Mumbai Indians,213,120,10.65
+1136574,Royal Challengers Bangalore,167,120,8.35
+1136575,Kolkata Knight Riders,163,113,8.654867256637168
+1136575,Rajasthan Royals,160,120,8.0
+1136576,Kings XI Punjab,193,120,9.65
+1136576,Sunrisers Hyderabad,178,120,8.9
+1136577,Chennai Super Kings,204,120,10.2
+1136577,Rajasthan Royals,140,111,7.5675675675675675
+1136578,Kings XI Punjab,126,67,11.28358208955224
+1136578,Kolkata Knight Riders,191,120,9.55
+1136579,Delhi Daredevils,174,120,8.7
+1136579,Royal Challengers Bangalore,176,108,9.777777777777779
+1136580,Chennai Super Kings,182,120,9.1
+1136580,Sunrisers Hyderabad,178,120,8.9
+1136581,Mumbai Indians,167,120,8.35
+1136581,Rajasthan Royals,168,118,8.542372881355933
+1136582,Delhi Daredevils,139,120,6.95
+1136582,Kings XI Punjab,143,120,7.15
+1136583,Mumbai Indians,87,113,4.619469026548673
+1136583,Sunrisers Hyderabad,118,112,6.321428571428571
+1136584,Chennai Super Kings,207,118,10.525423728813559
+1136584,Royal Challengers Bangalore,205,120,10.25
+1136585,Kings XI Punjab,119,116,6.155172413793104
+1136585,Sunrisers Hyderabad,132,120,6.6
+1136586,Delhi Daredevils,219,120,10.95
+1136586,Kolkata Knight Riders,164,120,8.2
+1136587,Chennai Super Kings,169,120,8.45
+1136587,Mumbai Indians,170,118,8.64406779661017
+1136588,Rajasthan Royals,140,120,7.0
+1136588,Sunrisers Hyderabad,151,120,7.55
+1136589,Kolkata Knight Riders,176,115,9.182608695652174
+1136589,Royal Challengers Bangalore,175,120,8.75
+1136590,Chennai Super Kings,211,120,10.55
+1136590,Delhi Daredevils,198,120,9.9
+1136591,Mumbai Indians,153,120,7.65
+1136591,Royal Challengers Bangalore,167,120,8.35
+1136592,Delhi Daredevils,196,103,11.417475728155338
+1136592,Rajasthan Royals,146,72,12.166666666666666
+1136593,Chennai Super Kings,177,120,8.85
+1136593,Kolkata Knight Riders,180,106,10.188679245283017
+1136594,Kings XI Punjab,174,120,8.7
+1136594,Mumbai Indians,176,114,9.263157894736842
+1136595,Chennai Super Kings,128,108,7.111111111111111
+1136595,Royal Challengers Bangalore,127,120,6.35
+1136596,Delhi Daredevils,163,120,8.15
+1136596,Sunrisers Hyderabad,164,119,8.268907563025211
+1136597,Kolkata Knight Riders,168,120,8.4
+1136597,Mumbai Indians,181,120,9.05
+1136598,Kings XI Punjab,155,112,8.303571428571429
+1136598,Rajasthan Royals,152,120,7.6
+1136599,Royal Challengers Bangalore,141,120,7.05
+1136599,Sunrisers Hyderabad,146,120,7.3
+1136600,Kings XI Punjab,143,120,7.15
+1136600,Rajasthan Royals,158,120,7.9
+1136601,Kolkata Knight Riders,108,109,5.944954128440367
+1136601,Mumbai Indians,210,120,10.5
+1136602,Delhi Daredevils,187,120,9.35
+1136602,Sunrisers Hyderabad,191,113,10.141592920353983
+1136603,Chennai Super Kings,176,120,8.8
+1136603,Rajasthan Royals,177,119,8.92436974789916
+1136604,Kings XI Punjab,214,120,10.7
+1136604,Kolkata Knight Riders,245,120,12.25
+1136605,Delhi Daredevils,181,120,9.05
+1136605,Royal Challengers Bangalore,187,114,9.842105263157896
+1136606,Chennai Super Kings,180,114,9.473684210526315
+1136606,Sunrisers Hyderabad,179,120,8.95
+1136607,Mumbai Indians,168,120,8.4
+1136607,Rajasthan Royals,171,108,9.5
+1136608,Kings XI Punjab,88,91,5.802197802197802
+1136608,Royal Challengers Bangalore,92,49,11.26530612244898
+1136609,Kolkata Knight Riders,145,108,8.055555555555555
+1136609,Rajasthan Royals,142,114,7.473684210526316
+1136610,Kings XI Punjab,183,120,9.15
+1136610,Mumbai Indians,186,120,9.3
+1136611,Royal Challengers Bangalore,218,120,10.9
+1136611,Sunrisers Hyderabad,204,120,10.2
+1136612,Chennai Super Kings,128,120,6.4
+1136612,Delhi Daredevils,162,120,8.1
+1136613,Rajasthan Royals,164,120,8.2
+1136613,Royal Challengers Bangalore,134,116,6.931034482758621
+1136614,Kolkata Knight Riders,173,118,8.796610169491524
+1136614,Sunrisers Hyderabad,172,120,8.6
+1136615,Delhi Daredevils,174,120,8.7
+1136615,Mumbai Indians,163,117,8.35897435897436
+1136616,Chennai Super Kings,159,115,8.295652173913043
+1136616,Kings XI Punjab,153,118,7.779661016949152
+1136617,Chennai Super Kings,140,115,7.304347826086956
+1136617,Sunrisers Hyderabad,139,120,6.95
+1136618,Kolkata Knight Riders,169,120,8.45
+1136618,Rajasthan Royals,144,120,7.2
+1136619,Kolkata Knight Riders,160,120,8.0
+1136619,Sunrisers Hyderabad,174,120,8.7
+1136620,Chennai Super Kings,181,111,9.783783783783784
+1136620,Sunrisers Hyderabad,178,120,8.9
+1175356,Chennai Super Kings,71,106,4.018867924528301
+1175356,Royal Challengers Bangalore,70,103,4.077669902912621
+1175357,Kolkata Knight Riders,183,118,9.305084745762711
+1175357,Sunrisers Hyderabad,181,120,9.05
+1175358,Delhi Capitals,213,120,10.65
+1175358,Mumbai Indians,176,116,9.10344827586207
+1175359,Kings XI Punjab,184,120,9.2
+1175359,Rajasthan Royals,170,120,8.5
+1175360,Chennai Super Kings,150,118,7.627118644067796
+1175360,Delhi Capitals,147,120,7.35
+1175361,Kings XI Punjab,190,120,9.5
+1175361,Kolkata Knight Riders,218,120,10.9
+1175362,Mumbai Indians,187,120,9.35
+1175362,Royal Challengers Bangalore,181,120,9.05
+1175363,Rajasthan Royals,198,120,9.9
+1175363,Sunrisers Hyderabad,201,114,10.578947368421053
+1175364,Kings XI Punjab,177,112,9.482142857142856
+1175364,Mumbai Indians,176,120,8.8
+1175365,Delhi Capitals,195,126,9.285714285714286
+1175365,Kolkata Knight Riders,192,126,9.142857142857142
+1175366,Royal Challengers Bangalore,113,119,5.697478991596639
+1175366,Sunrisers Hyderabad,231,120,11.55
+1175367,Chennai Super Kings,175,120,8.75
+1175367,Rajasthan Royals,167,120,8.35
+1175368,Delhi Capitals,152,116,7.862068965517242
+1175368,Kings XI Punjab,166,120,8.3
+1175369,Rajasthan Royals,164,119,8.268907563025211
+1175369,Royal Challengers Bangalore,158,120,7.9
+1175370,Chennai Super Kings,133,120,6.65
+1175370,Mumbai Indians,170,120,8.5
+1175371,Delhi Capitals,129,120,6.45
+1175371,Sunrisers Hyderabad,131,111,7.081081081081081
+1175372,Kolkata Knight Riders,206,115,10.747826086956522
+1175372,Royal Challengers Bangalore,205,120,10.25
+1178393,Chennai Super Kings,160,120,8.0
+1178393,Kings XI Punjab,138,120,6.9
+1178394,Mumbai Indians,136,120,6.8
+1178394,Sunrisers Hyderabad,96,106,5.433962264150943
+1178395,Delhi Capitals,152,113,8.070796460176991
+1178395,Royal Challengers Bangalore,149,120,7.45
+1178396,Kolkata Knight Riders,140,83,10.120481927710843
+1178396,Rajasthan Royals,139,120,6.95
+1178397,Kings XI Punjab,151,119,7.613445378151261
+1178397,Sunrisers Hyderabad,150,120,7.5
+1178398,Chennai Super Kings,111,104,6.403846153846154
+1178398,Kolkata Knight Riders,108,120,5.4
+1178399,Kings XI Punjab,197,120,9.85
+1178399,Mumbai Indians,198,120,9.9
+1178400,Chennai Super Kings,155,120,7.75
+1178400,Rajasthan Royals,151,120,7.55
+1178401,Delhi Capitals,180,113,9.557522123893806
+1178401,Kolkata Knight Riders,178,120,8.9
+1178402,Mumbai Indians,187,120,9.35
+1178402,Rajasthan Royals,188,117,9.64102564102564
+1178403,Kings XI Punjab,173,120,8.65
+1178403,Royal Challengers Bangalore,174,116,9.0
+1178404,Chennai Super Kings,162,118,8.23728813559322
+1178404,Kolkata Knight Riders,161,120,8.05
+1178405,Delhi Capitals,155,120,7.75
+1178405,Sunrisers Hyderabad,116,113,6.159292035398231
+1178406,Mumbai Indians,172,114,9.052631578947368
+1178406,Royal Challengers Bangalore,171,120,8.55
+1178407,Kings XI Punjab,182,121,9.024793388429751
+1178407,Rajasthan Royals,170,120,8.5
+1178408,Chennai Super Kings,132,120,6.6
+1178408,Sunrisers Hyderabad,137,101,8.138613861386139
+1178409,Delhi Capitals,128,120,6.4
+1178409,Mumbai Indians,168,120,8.4
+1178410,Kolkata Knight Riders,203,120,10.15
+1178410,Royal Challengers Bangalore,213,120,10.65
+1178411,Mumbai Indians,161,120,8.05
+1178411,Rajasthan Royals,162,115,8.452173913043477
+1178412,Delhi Capitals,166,118,8.440677966101694
+1178412,Kings XI Punjab,163,120,8.15
+1178413,Kolkata Knight Riders,159,120,7.95
+1178413,Sunrisers Hyderabad,161,90,10.733333333333333
+1178414,Chennai Super Kings,160,120,8.0
+1178414,Royal Challengers Bangalore,161,120,8.05
+1178415,Delhi Capitals,193,116,9.982758620689657
+1178415,Rajasthan Royals,191,120,9.55
+1178416,Chennai Super Kings,176,119,8.873949579831933
+1178416,Sunrisers Hyderabad,175,120,8.75
+1178417,Kings XI Punjab,185,120,9.25
+1178417,Royal Challengers Bangalore,202,120,10.1
+1178418,Kolkata Knight Riders,175,120,8.75
+1178418,Rajasthan Royals,177,116,9.155172413793103
+1178419,Chennai Super Kings,109,106,6.169811320754716
+1178419,Mumbai Indians,155,120,7.75
+1178420,Rajasthan Royals,161,115,8.4
+1178420,Sunrisers Hyderabad,160,120,8.0
+1178421,Delhi Capitals,187,120,9.35
+1178421,Royal Challengers Bangalore,171,120,8.55
+1178422,Kolkata Knight Riders,232,120,11.6
+1178422,Mumbai Indians,198,120,9.9
+1178423,Kings XI Punjab,167,120,8.35
+1178423,Sunrisers Hyderabad,212,120,10.6
+1178424,Rajasthan Royals,41,20,12.299999999999999
+1178424,Royal Challengers Bangalore,62,30,12.4
+1178425,Chennai Super Kings,179,120,8.95
+1178425,Delhi Capitals,99,98,6.061224489795919
+1178426,Mumbai Indians,171,123,8.341463414634147
+1178426,Sunrisers Hyderabad,170,124,8.225806451612902
+1178427,Kings XI Punjab,183,120,9.15
+1178427,Kolkata Knight Riders,185,108,10.277777777777779
+1178428,Delhi Capitals,121,97,7.484536082474226
+1178428,Rajasthan Royals,115,120,5.75
+1178429,Royal Challengers Bangalore,178,116,9.206896551724139
+1178429,Sunrisers Hyderabad,175,120,8.75
+1178430,Chennai Super Kings,170,120,8.5
+1178430,Kings XI Punjab,173,108,9.61111111111111
+1178431,Kolkata Knight Riders,133,120,6.65
+1178431,Mumbai Indians,134,97,8.288659793814432
+1181764,Chennai Super Kings,131,120,6.55
+1181764,Mumbai Indians,132,111,7.135135135135135
+1181766,Delhi Capitals,165,119,8.319327731092438
+1181766,Sunrisers Hyderabad,162,120,8.1
+1181767,Chennai Super Kings,151,114,7.947368421052632
+1181767,Delhi Capitals,147,120,7.35
+1181768,Chennai Super Kings,148,120,7.4
+1181768,Mumbai Indians,149,120,7.45
+1216492,Chennai Super Kings,166,116,8.586206896551724
+1216492,Mumbai Indians,162,120,8.1
+1216493,Delhi Capitals,160,122,7.868852459016394
+1216493,Kings XI Punjab,159,123,7.7560975609756095
+1216494,Kolkata Knight Riders,84,120,4.2
+1216494,Royal Challengers Bangalore,85,81,6.296296296296297
+1216495,Mumbai Indians,149,120,7.45
+1216495,Sunrisers Hyderabad,151,103,8.796116504854368
+1216496,Chennai Super Kings,200,120,10.0
+1216496,Rajasthan Royals,216,120,10.8
+1216497,Delhi Capitals,135,121,6.694214876033057
+1216497,Kolkata Knight Riders,194,120,9.7
+1216498,Kings XI Punjab,126,120,6.3
+1216498,Sunrisers Hyderabad,114,119,5.7478991596638656
+1216499,Mumbai Indians,166,115,8.660869565217391
+1216499,Royal Challengers Bangalore,164,120,8.2
+1216500,Delhi Capitals,184,121,9.12396694214876
+1216500,Rajasthan Royals,138,119,6.957983193277311
+1216501,Chennai Super Kings,157,120,7.85
+1216501,Kolkata Knight Riders,167,120,8.35
+1216502,Royal Challengers Bangalore,120,120,6.0
+1216502,Sunrisers Hyderabad,121,85,8.541176470588235
+1216503,Kings XI Punjab,143,120,7.15
+1216503,Mumbai Indians,191,120,9.55
+1216504,Kolkata Knight Riders,174,120,8.7
+1216504,Rajasthan Royals,137,120,6.85
+1216505,Delhi Capitals,154,114,8.105263157894736
+1216505,Royal Challengers Bangalore,152,120,7.6
+1216506,Chennai Super Kings,154,113,8.176991150442479
+1216506,Kings XI Punjab,153,120,7.65
+1216507,Rajasthan Royals,163,119,8.218487394957984
+1216507,Sunrisers Hyderabad,158,120,7.9
+1216508,Kolkata Knight Riders,146,120,7.3
+1216508,Mumbai Indians,195,120,9.75
+1216509,Chennai Super Kings,179,120,8.95
+1216509,Delhi Capitals,185,119,9.327731092436975
+1216510,Kings XI Punjab,206,121,10.21487603305785
+1216510,Royal Challengers Bangalore,109,102,6.411764705882353
+1216511,Mumbai Indians,193,121,9.570247933884296
+1216511,Rajasthan Royals,136,109,7.486238532110091
+1216512,Kolkata Knight Riders,166,124,8.032258064516128
+1216512,Sunrisers Hyderabad,165,123,8.048780487804878
+1216513,Chennai Super Kings,181,106,10.245283018867925
+1216513,Kings XI Punjab,178,120,8.9
+1216514,Rajasthan Royals,154,120,7.7
+1216514,Royal Challengers Bangalore,158,115,8.243478260869566
+1216515,Delhi Capitals,228,120,11.4
+1216515,Kolkata Knight Riders,210,120,10.5
+1216516,Chennai Super Kings,157,120,7.85
+1216516,Sunrisers Hyderabad,164,120,8.2
+1216517,Kings XI Punjab,196,130,9.046153846153846
+1216517,Mumbai Indians,192,132,8.727272727272727
+1216518,Rajasthan Royals,154,120,7.7
+1216518,Sunrisers Hyderabad,156,109,8.587155963302752
+1216519,Delhi Capitals,196,120,9.8
+1216519,Royal Challengers Bangalore,137,120,6.85
+1216520,Kings XI Punjab,150,113,7.964601769911505
+1216520,Kolkata Knight Riders,149,120,7.45
+1216521,Chennai Super Kings,114,120,5.7
+1216521,Mumbai Indians,116,74,9.405405405405405
+1216522,Rajasthan Royals,177,120,8.85
+1216522,Royal Challengers Bangalore,179,118,9.101694915254237
+1216523,Kings XI Punjab,162,120,8.1
+1216523,Kolkata Knight Riders,164,120,8.2
+1216524,Delhi Capitals,131,114,6.894736842105263
+1216524,Sunrisers Hyderabad,219,120,10.95
+1216525,Chennai Super Kings,132,120,6.6
+1216525,Royal Challengers Bangalore,169,120,8.45
+1216526,Kolkata Knight Riders,148,120,7.4
+1216526,Mumbai Indians,149,101,8.851485148514852
+1216527,Kings XI Punjab,223,121,11.057851239669422
+1216527,Rajasthan Royals,226,117,11.58974358974359
+1216528,Chennai Super Kings,167,120,8.35
+1216528,Sunrisers Hyderabad,147,120,7.35
+1216529,Delhi Capitals,162,120,8.1
+1216529,Mumbai Indians,166,118,8.440677966101694
+1216530,Kolkata Knight Riders,191,120,9.55
+1216530,Rajasthan Royals,131,120,6.55
+1216531,Kings XI Punjab,177,120,8.85
+1216531,Royal Challengers Bangalore,171,120,8.55
+1216532,Delhi Capitals,147,120,7.35
+1216532,Sunrisers Hyderabad,162,120,8.1
+1216533,Chennai Super Kings,125,120,6.25
+1216533,Rajasthan Royals,126,105,7.2
+1216534,Royal Challengers Bangalore,163,120,8.15
+1216534,Sunrisers Hyderabad,153,118,7.779661016949152
+1216535,Delhi Capitals,110,120,5.5
+1216535,Mumbai Indians,111,86,7.7441860465116275
+1216536,Chennai Super Kings,178,120,8.9
+1216536,Kolkata Knight Riders,172,120,8.6
+1216537,Kings XI Punjab,185,120,9.25
+1216537,Rajasthan Royals,186,105,10.628571428571428
+1216538,Mumbai Indians,208,120,10.4
+1216538,Sunrisers Hyderabad,174,120,8.7
+1216539,Chennai Super Kings,131,120,6.55
+1216539,Delhi Capitals,175,120,8.75
+1216540,Kolkata Knight Riders,112,120,5.6
+1216540,Royal Challengers Bangalore,194,120,9.7
+1216541,Mumbai Indians,195,120,9.75
+1216541,Rajasthan Royals,196,110,10.690909090909091
+1216542,Kings XI Punjab,132,101,7.841584158415842
+1216542,Sunrisers Hyderabad,201,120,10.05
+1216543,Delhi Capitals,161,120,8.05
+1216543,Rajasthan Royals,148,120,7.4
+1216544,Chennai Super Kings,150,112,8.035714285714285
+1216544,Royal Challengers Bangalore,145,120,7.25
+1216545,Kolkata Knight Riders,145,108,8.055555555555555
+1216545,Sunrisers Hyderabad,142,120,7.1
+1216546,Delhi Capitals,164,120,8.2
+1216546,Kings XI Punjab,167,114,8.789473684210526
+1216547,Mumbai Indians,208,126,9.904761904761905
+1216547,Royal Challengers Bangalore,212,126,10.095238095238095
+1237177,Delhi Capitals,143,120,7.15
+1237177,Mumbai Indians,200,120,10.0
+1237178,Royal Challengers Bangalore,131,120,6.55
+1237178,Sunrisers Hyderabad,132,118,6.711864406779661
+1237180,Delhi Capitals,189,120,9.45
+1237180,Sunrisers Hyderabad,172,120,8.6
+1237181,Delhi Capitals,156,120,7.8
+1237181,Mumbai Indians,157,112,8.410714285714285
+1254058,Mumbai Indians,159,120,7.95
+1254058,Royal Challengers Bangalore,160,120,8.0
+1254059,Chennai Super Kings,188,120,9.4
+1254059,Delhi Capitals,190,112,10.178571428571427
+1254060,Kolkata Knight Riders,187,120,9.35
+1254060,Sunrisers Hyderabad,177,120,8.85
+1254061,Punjab Kings,221,120,11.05
+1254061,Rajasthan Royals,217,120,10.85
+1254062,Kolkata Knight Riders,142,120,7.1
+1254062,Mumbai Indians,152,120,7.6
+1254063,Royal Challengers Bangalore,149,120,7.45
+1254063,Sunrisers Hyderabad,143,120,7.15
+1254064,Delhi Capitals,147,120,7.35
+1254064,Rajasthan Royals,150,118,7.627118644067796
+1254065,Chennai Super Kings,107,94,6.829787234042554
+1254065,Punjab Kings,106,120,5.3
+1254066,Mumbai Indians,150,120,7.5
+1254066,Sunrisers Hyderabad,137,118,6.966101694915253
+1254067,Kolkata Knight Riders,166,120,8.3
+1254067,Royal Challengers Bangalore,204,120,10.2
+1254068,Delhi Capitals,198,110,10.8
+1254068,Punjab Kings,195,120,9.75
+1254069,Chennai Super Kings,188,120,9.4
+1254069,Rajasthan Royals,143,120,7.15
+1254070,Delhi Capitals,138,115,7.199999999999999
+1254070,Mumbai Indians,137,120,6.85
+1254071,Punjab Kings,120,118,6.101694915254237
+1254071,Sunrisers Hyderabad,121,112,6.482142857142857
+1254072,Chennai Super Kings,220,120,11.0
+1254072,Kolkata Knight Riders,202,115,10.539130434782608
+1254073,Rajasthan Royals,177,120,8.85
+1254073,Royal Challengers Bangalore,181,99,10.969696969696969
+1254074,Mumbai Indians,131,120,6.55
+1254074,Punjab Kings,132,106,7.471698113207546
+1254075,Kolkata Knight Riders,133,120,6.65
+1254075,Rajasthan Royals,134,113,7.115044247787611
+1254076,Chennai Super Kings,191,120,9.55
+1254076,Royal Challengers Bangalore,122,120,6.1
+1254077,Delhi Capitals,167,126,7.9523809523809526
+1254077,Sunrisers Hyderabad,166,126,7.904761904761905
+1254078,Kolkata Knight Riders,126,100,7.56
+1254078,Punjab Kings,123,120,6.15
+1254079,Delhi Capitals,170,120,8.5
+1254079,Royal Challengers Bangalore,171,120,8.55
+1254080,Chennai Super Kings,173,111,9.35135135135135
+1254080,Sunrisers Hyderabad,171,120,8.55
+1254081,Mumbai Indians,172,111,9.297297297297296
+1254081,Rajasthan Royals,171,120,8.55
+1254082,Delhi Capitals,156,99,9.454545454545455
+1254082,Kolkata Knight Riders,154,120,7.7
+1254083,Punjab Kings,179,120,8.95
+1254083,Royal Challengers Bangalore,145,120,7.25
+1254084,Chennai Super Kings,218,120,10.9
+1254084,Mumbai Indians,219,120,10.95
+1254085,Rajasthan Royals,220,120,11.0
+1254085,Sunrisers Hyderabad,165,120,8.25
+1254086,Delhi Capitals,167,106,9.452830188679245
+1254086,Punjab Kings,166,120,8.3
+1254087,Kolkata Knight Riders,94,60,9.4
+1254087,Royal Challengers Bangalore,92,114,4.842105263157895
+1254088,Mumbai Indians,235,120,11.75
+1254088,Sunrisers Hyderabad,193,120,9.65
+1254089,Chennai Super Kings,189,120,9.45
+1254089,Rajasthan Royals,190,105,10.857142857142858
+1254090,Punjab Kings,158,120,7.9
+1254090,Royal Challengers Bangalore,164,120,8.2
+1254091,Chennai Super Kings,139,118,7.067796610169491
+1254091,Sunrisers Hyderabad,134,120,6.7
+1254092,Delhi Capitals,127,120,6.35
+1254092,Kolkata Knight Riders,130,110,7.090909090909092
+1254093,Mumbai Indians,94,50,11.28
+1254093,Rajasthan Royals,90,120,4.5
+1254094,Chennai Super Kings,134,120,6.7
+1254094,Punjab Kings,139,78,10.692307692307692
+1254095,Royal Challengers Bangalore,137,120,6.85
+1254095,Sunrisers Hyderabad,141,120,7.05
+1254096,Kolkata Knight Riders,159,91,10.483516483516484
+1254096,Mumbai Indians,155,120,7.75
+1254097,Delhi Capitals,154,120,7.7
+1254097,Rajasthan Royals,121,120,6.05
+1254098,Chennai Super Kings,172,120,8.6
+1254098,Kolkata Knight Riders,171,120,8.55
+1254099,Mumbai Indians,137,114,7.2105263157894735
+1254099,Punjab Kings,135,120,6.75
+1254100,Rajasthan Royals,164,120,8.2
+1254100,Sunrisers Hyderabad,167,111,9.027027027027026
+1254101,Delhi Capitals,164,120,8.2
+1254101,Royal Challengers Bangalore,166,120,8.3
+1254102,Kolkata Knight Riders,165,120,8.25
+1254102,Punjab Kings,168,117,8.615384615384615
+1254103,Rajasthan Royals,149,120,7.45
+1254103,Royal Challengers Bangalore,153,103,8.9126213592233
+1254104,Chennai Super Kings,156,120,7.8
+1254104,Mumbai Indians,136,120,6.8
+1254105,Delhi Capitals,139,107,7.794392523364486
+1254105,Sunrisers Hyderabad,134,120,6.7
+1254106,Kolkata Knight Riders,171,120,8.55
+1254106,Rajasthan Royals,85,97,5.257731958762887
+1254107,Punjab Kings,125,120,6.25
+1254107,Sunrisers Hyderabad,120,120,6.0
+1254108,Mumbai Indians,111,109,6.110091743119265
+1254108,Royal Challengers Bangalore,165,120,8.25
+1254109,Kolkata Knight Riders,119,118,6.0508474576271185
+1254109,Sunrisers Hyderabad,115,120,5.75
+1254110,Chennai Super Kings,136,120,6.8
+1254110,Delhi Capitals,139,118,7.067796610169491
+1254111,Punjab Kings,183,120,9.15
+1254111,Rajasthan Royals,185,120,9.25
+1254112,Delhi Capitals,132,115,6.88695652173913
+1254112,Mumbai Indians,129,120,6.45
+1254113,Chennai Super Kings,157,109,8.642201834862385
+1254113,Royal Challengers Bangalore,156,120,7.8
+1254114,Chennai Super Kings,173,118,8.796610169491524
+1254114,Delhi Capitals,172,120,8.6
+1254115,Kolkata Knight Riders,139,118,7.067796610169491
+1254115,Royal Challengers Bangalore,138,120,6.9
+1254116,Delhi Capitals,135,120,6.75
+1254116,Kolkata Knight Riders,136,119,6.857142857142858
+1254117,Chennai Super Kings,192,120,9.6
+1254117,Kolkata Knight Riders,165,120,8.25
+1304047,Chennai Super Kings,131,120,6.55
+1304047,Kolkata Knight Riders,133,111,7.1891891891891895
+1304048,Delhi Capitals,179,110,9.763636363636364
+1304048,Mumbai Indians,177,120,8.85
+1304049,Punjab Kings,208,114,10.947368421052632
+1304049,Royal Challengers Bangalore,205,120,10.25
+1304050,Gujarat Titans,161,118,8.186440677966102
+1304050,Lucknow Super Giants,158,120,7.9
+1304051,Rajasthan Royals,210,120,10.5
+1304051,Sunrisers Hyderabad,149,120,7.45
+1304052,Kolkata Knight Riders,128,113,6.796460176991151
+1304052,Royal Challengers Bangalore,132,116,6.8275862068965525
+1304053,Chennai Super Kings,210,120,10.5
+1304053,Lucknow Super Giants,211,117,10.820512820512821
+1304054,Kolkata Knight Riders,141,87,9.724137931034482
+1304054,Punjab Kings,137,110,7.4727272727272736
+1304055,Mumbai Indians,170,120,8.5
+1304055,Rajasthan Royals,193,120,9.65
+1304056,Delhi Capitals,157,120,7.85
+1304056,Gujarat Titans,171,120,8.55
+1304057,Chennai Super Kings,126,108,7.0
+1304057,Punjab Kings,180,120,9.0
+1304058,Lucknow Super Giants,169,120,8.45
+1304058,Sunrisers Hyderabad,157,120,7.85
+1304059,Rajasthan Royals,169,120,8.45
+1304059,Royal Challengers Bangalore,173,115,9.02608695652174
+1304060,Kolkata Knight Riders,162,96,10.125
+1304060,Mumbai Indians,161,120,8.05
+1304061,Delhi Capitals,149,120,7.45
+1304061,Lucknow Super Giants,155,118,7.881355932203389
+1304062,Gujarat Titans,190,120,9.5
+1304062,Punjab Kings,189,120,9.45
+1304063,Chennai Super Kings,154,120,7.7
+1304063,Sunrisers Hyderabad,155,106,8.773584905660377
+1304064,Mumbai Indians,151,120,7.55
+1304064,Royal Challengers Bangalore,152,111,8.216216216216216
+1304065,Delhi Capitals,215,121,10.661157024793388
+1304065,Kolkata Knight Riders,171,118,8.694915254237287
+1304066,Lucknow Super Giants,162,120,8.1
+1304066,Rajasthan Royals,165,120,8.25
+1304067,Gujarat Titans,162,120,8.1
+1304067,Sunrisers Hyderabad,168,115,8.765217391304347
+1304068,Chennai Super Kings,216,120,10.8
+1304068,Royal Challengers Bangalore,193,120,9.65
+1304069,Mumbai Indians,186,120,9.3
+1304069,Punjab Kings,198,120,9.9
+1304070,Gujarat Titans,192,120,9.6
+1304070,Rajasthan Royals,155,120,7.75
+1304071,Kolkata Knight Riders,175,120,8.75
+1304071,Sunrisers Hyderabad,176,107,9.869158878504674
+1304072,Lucknow Super Giants,199,120,9.95
+1304072,Mumbai Indians,181,120,9.05
+1304073,Delhi Capitals,173,120,8.65
+1304073,Royal Challengers Bangalore,189,120,9.45
+1304074,Punjab Kings,151,120,7.55
+1304074,Sunrisers Hyderabad,152,113,8.070796460176991
+1304075,Chennai Super Kings,169,120,8.45
+1304075,Gujarat Titans,170,119,8.571428571428571
+1304076,Kolkata Knight Riders,210,118,10.677966101694915
+1304076,Rajasthan Royals,217,120,10.85
+1304077,Lucknow Super Giants,163,120,8.15
+1304077,Royal Challengers Bangalore,181,120,9.05
+1304078,Delhi Capitals,119,63,11.333333333333334
+1304078,Punjab Kings,115,120,5.75
+1304079,Chennai Super Kings,156,120,7.8
+1304079,Mumbai Indians,155,120,7.75
+1304080,Delhi Capitals,207,121,10.264462809917354
+1304080,Rajasthan Royals,222,120,11.1
+1304081,Gujarat Titans,156,120,7.8
+1304081,Kolkata Knight Riders,148,120,7.4
+1304082,Royal Challengers Bangalore,68,97,4.2061855670103085
+1304082,Sunrisers Hyderabad,72,48,9.0
+1304083,Lucknow Super Giants,168,120,8.4
+1304083,Mumbai Indians,132,120,6.6
+1304084,Chennai Super Kings,176,120,8.8
+1304084,Punjab Kings,187,120,9.35
+1304085,Rajasthan Royals,144,120,7.2
+1304085,Royal Challengers Bangalore,115,117,5.897435897435898
+1304086,Gujarat Titans,199,120,9.95
+1304086,Sunrisers Hyderabad,195,120,9.75
+1304087,Delhi Capitals,150,114,7.894736842105263
+1304087,Kolkata Knight Riders,146,120,7.3
+1304088,Lucknow Super Giants,153,120,7.65
+1304088,Punjab Kings,133,120,6.65
+1304089,Gujarat Titans,174,117,8.923076923076923
+1304089,Royal Challengers Bangalore,170,120,8.5
+1304090,Mumbai Indians,161,116,8.327586206896552
+1304090,Rajasthan Royals,158,120,7.9
+1304091,Delhi Capitals,189,120,9.45
+1304091,Lucknow Super Giants,195,120,9.75
+1304092,Chennai Super Kings,202,120,10.1
+1304092,Sunrisers Hyderabad,189,120,9.45
+1304093,Kolkata Knight Riders,158,115,8.243478260869566
+1304093,Rajasthan Royals,152,120,7.6
+1304094,Gujarat Titans,143,120,7.15
+1304094,Punjab Kings,145,96,9.0625
+1304095,Chennai Super Kings,160,120,8.0
+1304095,Royal Challengers Bangalore,173,120,8.65
+1304096,Delhi Capitals,207,120,10.35
+1304096,Sunrisers Hyderabad,186,120,9.3
+1304097,Gujarat Titans,172,120,8.6
+1304097,Mumbai Indians,177,120,8.85
+1304098,Punjab Kings,189,120,9.45
+1304098,Rajasthan Royals,190,118,9.661016949152541
+1304099,Kolkata Knight Riders,101,87,6.9655172413793105
+1304099,Lucknow Super Giants,176,120,8.8
+1304100,Royal Challengers Bangalore,192,120,9.6
+1304100,Sunrisers Hyderabad,125,116,6.4655172413793105
+1304101,Chennai Super Kings,208,120,10.4
+1304101,Delhi Capitals,117,106,6.6226415094339615
+1304102,Kolkata Knight Riders,165,120,8.25
+1304102,Mumbai Indians,113,105,6.457142857142857
+1304103,Gujarat Titans,144,120,7.2
+1304103,Lucknow Super Giants,82,83,5.927710843373494
+1304104,Delhi Capitals,161,109,8.862385321100916
+1304104,Rajasthan Royals,160,120,8.0
+1304105,Chennai Super Kings,97,96,6.0625
+1304105,Mumbai Indians,103,89,6.943820224719101
+1304106,Punjab Kings,209,120,10.45
+1304106,Royal Challengers Bangalore,155,120,7.75
+1304107,Kolkata Knight Riders,177,120,8.85
+1304107,Sunrisers Hyderabad,123,120,6.15
+1304108,Chennai Super Kings,133,120,6.65
+1304108,Gujarat Titans,137,115,7.147826086956521
+1304109,Lucknow Super Giants,154,120,7.7
+1304109,Rajasthan Royals,178,120,8.9
+1304110,Delhi Capitals,159,120,7.95
+1304110,Punjab Kings,142,120,7.1
+1304111,Mumbai Indians,190,121,9.421487603305785
+1304111,Sunrisers Hyderabad,193,120,9.65
+1304112,Kolkata Knight Riders,208,120,10.4
+1304112,Lucknow Super Giants,210,120,10.5
+1304113,Gujarat Titans,168,120,8.4
+1304113,Royal Challengers Bangalore,170,112,9.107142857142856
+1304114,Chennai Super Kings,150,120,7.5
+1304114,Rajasthan Royals,151,118,7.677966101694915
+1304115,Delhi Capitals,159,120,7.95
+1304115,Mumbai Indians,160,115,8.347826086956522
+1304116,Punjab Kings,160,91,10.54945054945055
+1304116,Sunrisers Hyderabad,157,120,7.85
+1312197,Gujarat Titans,191,117,9.794871794871796
+1312197,Rajasthan Royals,188,120,9.4
+1312198,Lucknow Super Giants,193,120,9.65
+1312198,Royal Challengers Bangalore,207,120,10.35
+1312199,Rajasthan Royals,161,109,8.862385321100916
+1312199,Royal Challengers Bangalore,157,120,7.85
+1312200,Gujarat Titans,133,109,7.321100917431192
+1312200,Rajasthan Royals,130,120,6.5
+1359475,Chennai Super Kings,178,120,8.9
+1359475,Gujarat Titans,182,116,9.413793103448276
+1359476,Kolkata Knight Riders,146,96,9.125
+1359476,Punjab Kings,191,120,9.55
+1359477,Delhi Capitals,143,120,7.15
+1359477,Lucknow Super Giants,193,120,9.65
+1359478,Rajasthan Royals,203,120,10.15
+1359478,Sunrisers Hyderabad,131,120,6.55
+1359479,Mumbai Indians,171,120,8.55
+1359479,Royal Challengers Bangalore,172,98,10.53061224489796
+1359480,Chennai Super Kings,217,120,10.85
+1359480,Lucknow Super Giants,205,121,10.165289256198346
+1359481,Delhi Capitals,162,120,8.1
+1359481,Gujarat Titans,163,109,8.972477064220183
+1359482,Punjab Kings,197,121,9.768595041322314
+1359482,Rajasthan Royals,192,120,9.6
+1359483,Kolkata Knight Riders,204,120,10.2
+1359483,Royal Challengers Bangalore,123,106,6.962264150943396
+1359484,Lucknow Super Giants,127,96,7.9375
+1359484,Sunrisers Hyderabad,121,120,6.05
+1359485,Delhi Capitals,142,120,7.1
+1359485,Rajasthan Royals,199,120,9.95
+1359486,Chennai Super Kings,159,109,8.75229357798165
+1359486,Mumbai Indians,157,120,7.85
+1359487,Gujarat Titans,204,120,10.2
+1359487,Kolkata Knight Riders,207,120,10.35
+1359488,Punjab Kings,143,120,7.15
+1359488,Sunrisers Hyderabad,145,103,8.446601941747572
+1359489,Lucknow Super Giants,213,120,10.65
+1359489,Royal Challengers Bangalore,212,120,10.6
+1359490,Delhi Capitals,172,118,8.745762711864407
+1359490,Mumbai Indians,173,120,8.65
+1359491,Chennai Super Kings,172,120,8.6
+1359491,Rajasthan Royals,175,120,8.75
+1359492,Gujarat Titans,154,119,7.764705882352942
+1359492,Punjab Kings,153,120,7.65
+1359493,Kolkata Knight Riders,205,121,10.165289256198346
+1359493,Sunrisers Hyderabad,228,120,11.4
+1359494,Delhi Capitals,151,120,7.55
+1359494,Royal Challengers Bangalore,174,120,8.7
+1359495,Lucknow Super Giants,159,121,7.884297520661157
+1359495,Punjab Kings,161,117,8.256410256410257
+1359496,Kolkata Knight Riders,185,120,9.25
+1359496,Mumbai Indians,186,106,10.528301886792452
+1359497,Gujarat Titans,177,120,8.85
+1359497,Rajasthan Royals,179,116,9.258620689655173
+1359498,Chennai Super Kings,226,120,11.3
+1359498,Royal Challengers Bangalore,218,120,10.9
+1359499,Mumbai Indians,192,120,9.6
+1359499,Sunrisers Hyderabad,178,119,8.974789915966387
+1359500,Lucknow Super Giants,154,120,7.7
+1359500,Rajasthan Royals,144,120,7.2
+1359501,Punjab Kings,150,110,8.181818181818182
+1359501,Royal Challengers Bangalore,174,120,8.7
+1359502,Delhi Capitals,128,116,6.620689655172415
+1359502,Kolkata Knight Riders,127,120,6.35
+1359503,Chennai Super Kings,138,112,7.392857142857142
+1359503,Sunrisers Hyderabad,134,120,6.7
+1359504,Gujarat Titans,135,120,6.75
+1359504,Lucknow Super Giants,128,120,6.4
+1359505,Mumbai Indians,201,120,10.05
+1359505,Punjab Kings,214,120,10.7
+1359506,Rajasthan Royals,182,120,9.1
+1359506,Royal Challengers Bangalore,189,120,9.45
+1359507,Chennai Super Kings,235,120,11.75
+1359507,Kolkata Knight Riders,186,120,9.3
+1359508,Delhi Capitals,144,120,7.2
+1359508,Sunrisers Hyderabad,137,120,6.85
+1359509,Gujarat Titans,207,120,10.35
+1359509,Mumbai Indians,152,120,7.6
+1359510,Kolkata Knight Riders,200,120,10.0
+1359510,Royal Challengers Bangalore,179,120,8.95
+1359511,Chennai Super Kings,170,120,8.5
+1359511,Rajasthan Royals,202,120,10.1
+1359512,Lucknow Super Giants,257,121,12.74380165289256
+1359512,Punjab Kings,201,119,10.134453781512606
+1359513,Gujarat Titans,180,107,10.093457943925234
+1359513,Kolkata Knight Riders,179,120,8.95
+1359514,Delhi Capitals,188,120,9.4
+1359514,Sunrisers Hyderabad,197,120,9.85
+1359515,Chennai Super Kings,200,120,10.0
+1359515,Punjab Kings,201,120,10.05
+1359516,Mumbai Indians,214,117,10.974358974358974
+1359516,Rajasthan Royals,212,120,10.6
+1359517,Lucknow Super Giants,108,119,5.445378151260504
+1359517,Royal Challengers Bangalore,126,120,6.3
+1359518,Delhi Capitals,130,120,6.5
+1359518,Gujarat Titans,125,120,6.25
+1359519,Lucknow Super Giants,125,116,6.4655172413793105
+1359520,Mumbai Indians,216,113,11.469026548672566
+1359520,Punjab Kings,214,120,10.7
+1359521,Kolkata Knight Riders,171,120,8.55
+1359521,Sunrisers Hyderabad,166,120,8.3
+1359522,Gujarat Titans,119,83,8.602409638554217
+1359522,Rajasthan Royals,118,107,6.616822429906542
+1359523,Chennai Super Kings,140,106,7.924528301886792
+1359523,Mumbai Indians,139,120,6.95
+1359524,Delhi Capitals,187,100,11.219999999999999
+1359524,Royal Challengers Bangalore,181,120,9.05
+1359525,Gujarat Titans,227,120,11.35
+1359525,Lucknow Super Giants,171,120,8.55
+1359526,Rajasthan Royals,214,120,10.7
+1359526,Sunrisers Hyderabad,217,120,10.85
+1359527,Kolkata Knight Riders,182,120,9.1
+1359527,Punjab Kings,179,120,8.95
+1359528,Mumbai Indians,200,100,12.0
+1359528,Royal Challengers Bangalore,199,120,9.95
+1359529,Chennai Super Kings,167,120,8.35
+1359529,Delhi Capitals,140,120,7.0
+1359530,Kolkata Knight Riders,149,120,7.45
+1359530,Rajasthan Royals,151,79,11.468354430379748
+1359531,Gujarat Titans,191,120,9.55
+1359531,Mumbai Indians,218,120,10.9
+1359532,Lucknow Super Giants,185,116,9.56896551724138
+1359532,Sunrisers Hyderabad,182,120,9.1
+1359533,Delhi Capitals,136,120,6.8
+1359533,Punjab Kings,167,120,8.35
+1359534,Rajasthan Royals,59,63,5.619047619047619
+1359534,Royal Challengers Bangalore,171,120,8.55
+1359535,Chennai Super Kings,144,120,7.2
+1359535,Kolkata Knight Riders,147,111,7.945945945945946
+1359536,Gujarat Titans,188,120,9.4
+1359536,Sunrisers Hyderabad,154,120,7.7
+1359537,Lucknow Super Giants,177,120,8.85
+1359537,Mumbai Indians,172,121,8.52892561983471
+1359538,Delhi Capitals,213,120,10.65
+1359538,Punjab Kings,198,120,9.9
+1359539,Royal Challengers Bangalore,187,116,9.672413793103448
+1359539,Sunrisers Hyderabad,186,120,9.3
+1359540,Punjab Kings,187,120,9.35
+1359540,Rajasthan Royals,189,118,9.610169491525424
+1359541,Chennai Super Kings,223,120,11.15
+1359541,Delhi Capitals,146,120,7.3
+1359542,Kolkata Knight Riders,175,120,8.75
+1359542,Lucknow Super Giants,176,120,8.8
+1359543,Mumbai Indians,201,108,11.166666666666666
+1359543,Sunrisers Hyderabad,200,120,10.0
+1359544,Gujarat Titans,198,115,10.330434782608695
+1359544,Royal Challengers Bangalore,197,120,9.85
+1370350,Chennai Super Kings,172,121,8.52892561983471
+1370350,Gujarat Titans,157,120,7.85
+1370351,Lucknow Super Giants,101,99,6.121212121212121
+1370351,Mumbai Indians,182,120,9.1
+1370352,Gujarat Titans,233,120,11.65
+1370352,Mumbai Indians,171,110,9.327272727272728
+1370353,Chennai Super Kings,171,90,11.4
+1370353,Gujarat Titans,214,120,10.7
+1422119,Chennai Super Kings,176,112,9.428571428571429
+1422119,Royal Challengers Bengaluru,173,120,8.65
+1422120,Delhi Capitals,174,120,8.7
+1422120,Punjab Kings,177,116,9.155172413793103
+1422121,Kolkata Knight Riders,208,120,10.4
+1422121,Sunrisers Hyderabad,204,120,10.2
+1422122,Lucknow Super Giants,173,120,8.65
+1422122,Rajasthan Royals,193,120,9.65
+1422123,Gujarat Titans,168,120,8.4
+1422123,Mumbai Indians,162,120,8.1
+1422124,Punjab Kings,176,120,8.8
+1422124,Royal Challengers Bengaluru,178,116,9.206896551724139
+1422125,Chennai Super Kings,206,120,10.3
+1422125,Gujarat Titans,143,120,7.15
+1422126,Mumbai Indians,246,120,12.3
+1422126,Sunrisers Hyderabad,277,120,13.85
+1422127,Delhi Capitals,173,120,8.65
+1422127,Rajasthan Royals,185,120,9.25
+1422128,Kolkata Knight Riders,186,101,11.04950495049505
+1422128,Royal Challengers Bengaluru,182,120,9.1
+1422129,Lucknow Super Giants,199,120,9.95
+1422129,Punjab Kings,178,120,8.9
+1422130,Gujarat Titans,168,115,8.765217391304347
+1422130,Sunrisers Hyderabad,162,120,8.1
+1422131,Chennai Super Kings,171,120,8.55
+1422131,Delhi Capitals,191,121,9.47107438016529
+1422132,Mumbai Indians,125,120,6.25
+1422132,Rajasthan Royals,127,93,8.193548387096774
+1422133,Lucknow Super Giants,181,120,9.05
+1422133,Royal Challengers Bengaluru,153,118,7.779661016949152
+1422134,Delhi Capitals,166,105,9.485714285714286
+1422134,Kolkata Knight Riders,272,120,13.6
+1422135,Gujarat Titans,199,120,9.95
+1422135,Punjab Kings,200,119,10.08403361344538
+1422136,Chennai Super Kings,165,120,8.25
+1422136,Sunrisers Hyderabad,166,109,9.137614678899082
+1422137,Rajasthan Royals,189,115,9.86086956521739
+1422137,Royal Challengers Bengaluru,183,120,9.15
+1422138,Delhi Capitals,205,120,10.25
+1422138,Mumbai Indians,234,120,11.7
+1422139,Gujarat Titans,130,114,6.842105263157895
+1422139,Lucknow Super Giants,163,120,8.15
+1426260,Chennai Super Kings,141,106,7.981132075471698
+1426260,Kolkata Knight Riders,137,120,6.85
+1426261,Punjab Kings,180,120,9.0
+1426261,Sunrisers Hyderabad,182,120,9.1
+1426262,Gujarat Titans,199,120,9.95
+1426262,Rajasthan Royals,196,120,9.8
+1426263,Mumbai Indians,199,93,12.838709677419354
+1426263,Royal Challengers Bengaluru,196,120,9.8
+1426264,Delhi Capitals,170,109,9.357798165137615
+1426264,Lucknow Super Giants,167,120,8.35
+1426265,Punjab Kings,147,120,7.35
+1426265,Rajasthan Royals,152,119,7.663865546218488
+1426266,Kolkata Knight Riders,162,94,10.340425531914894
+1426266,Lucknow Super Giants,161,120,8.05
+1426267,Chennai Super Kings,206,120,10.3
+1426267,Mumbai Indians,186,120,9.3
+1426268,Royal Challengers Bengaluru,262,120,13.1
+1426268,Sunrisers Hyderabad,287,120,14.35
+1426269,Kolkata Knight Riders,223,120,11.15
+1426269,Rajasthan Royals,224,120,11.2
+1426270,Delhi Capitals,92,53,10.415094339622641
+1426270,Gujarat Titans,89,105,5.085714285714285
+1426271,Mumbai Indians,192,120,9.6
+1426271,Punjab Kings,183,115,9.54782608695652
+1426272,Chennai Super Kings,176,120,8.8
+1426272,Lucknow Super Giants,180,114,9.473684210526315
+1426273,Delhi Capitals,199,115,10.382608695652173
+1426273,Sunrisers Hyderabad,266,120,13.3
+1426274,Kolkata Knight Riders,222,121,11.008264462809917
+1426274,Royal Challengers Bengaluru,221,120,11.05
+1426275,Gujarat Titans,146,115,7.617391304347826
+1426275,Punjab Kings,142,120,7.1
+1426276,Mumbai Indians,179,120,8.95
+1426276,Rajasthan Royals,183,112,9.803571428571429
+1426277,Chennai Super Kings,210,120,10.5
+1426277,Lucknow Super Giants,213,117,10.923076923076923
+1426278,Delhi Capitals,224,120,11.2
+1426278,Gujarat Titans,220,120,11.0
+1426279,Royal Challengers Bengaluru,206,120,10.3
+1426279,Sunrisers Hyderabad,171,120,8.55
+1426280,Kolkata Knight Riders,261,120,13.05
+1426280,Punjab Kings,262,112,14.035714285714285
+1426281,Delhi Capitals,257,120,12.85
+1426281,Mumbai Indians,247,120,12.35
+1426282,Lucknow Super Giants,196,120,9.8
+1426282,Rajasthan Royals,199,114,10.473684210526315
+1426283,Gujarat Titans,200,120,10.0
+1426283,Royal Challengers Bengaluru,206,96,12.875
+1426284,Chennai Super Kings,212,120,10.6
+1426284,Sunrisers Hyderabad,134,113,7.115044247787611
+1426285,Delhi Capitals,153,120,7.65
+1426285,Kolkata Knight Riders,157,100,9.42
+1426286,Lucknow Super Giants,145,116,7.500000000000001
+1426286,Mumbai Indians,144,120,7.2
+1426287,Chennai Super Kings,162,120,8.1
+1426287,Punjab Kings,163,107,9.14018691588785
+1426288,Rajasthan Royals,200,120,10.0
+1426288,Sunrisers Hyderabad,201,120,10.05
+1426289,Kolkata Knight Riders,169,119,8.521008403361344
+1426289,Mumbai Indians,145,113,7.6991150442477885
+1426290,Gujarat Titans,147,117,7.538461538461538
+1426290,Royal Challengers Bengaluru,152,82,11.121951219512196
+1426291,Chennai Super Kings,167,120,8.35
+1426291,Punjab Kings,139,120,6.95
+1426292,Kolkata Knight Riders,235,120,11.75
+1426292,Lucknow Super Giants,137,97,8.474226804123711
+1426293,Mumbai Indians,174,104,10.038461538461538
+1426293,Sunrisers Hyderabad,173,120,8.65
+1426294,Delhi Capitals,221,120,11.05
+1426294,Rajasthan Royals,201,120,10.05
+1426295,Lucknow Super Giants,165,120,8.25
+1426295,Sunrisers Hyderabad,167,58,17.27586206896552
+1426296,Punjab Kings,181,102,10.647058823529411
+1426296,Royal Challengers Bengaluru,241,120,12.05
+1426297,Chennai Super Kings,196,120,9.8
+1426297,Gujarat Titans,231,120,11.55
+1426298,Kolkata Knight Riders,157,96,9.8125
+1426298,Mumbai Indians,139,97,8.597938144329897
+1426299,Chennai Super Kings,145,110,7.909090909090909
+1426299,Rajasthan Royals,141,120,7.05
+1426300,Delhi Capitals,140,115,7.304347826086956
+1426300,Royal Challengers Bengaluru,187,120,9.35
+1426302,Delhi Capitals,208,120,10.4
+1426302,Lucknow Super Giants,189,120,9.45
+1426303,Punjab Kings,145,113,7.6991150442477885
+1426303,Rajasthan Royals,144,120,7.2
+1426305,Lucknow Super Giants,214,120,10.7
+1426305,Mumbai Indians,196,120,9.8
+1426306,Chennai Super Kings,191,120,9.55
+1426306,Royal Challengers Bengaluru,218,120,10.9
+1426307,Punjab Kings,214,120,10.7
+1426307,Sunrisers Hyderabad,215,115,11.217391304347826
+1426309,Kolkata Knight Riders,164,82,12.0
+1426309,Sunrisers Hyderabad,159,117,8.153846153846153
+1426310,Rajasthan Royals,174,114,9.157894736842104
+1426310,Royal Challengers Bengaluru,172,120,8.6
+1426311,Rajasthan Royals,139,120,6.95
+1426311,Sunrisers Hyderabad,175,120,8.75
+1426312,Kolkata Knight Riders,114,63,10.857142857142858
+1426312,Sunrisers Hyderabad,113,111,6.108108108108108

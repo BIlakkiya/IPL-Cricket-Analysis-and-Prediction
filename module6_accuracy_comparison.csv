@@ -1,0 +1,5 @@
+Model,Accuracy (%)
+Original Decision Tree,52.752294
+Original Logistic Regression,51.834862
+Improved Decision Tree,51.37614678899083
+Original Random Forest,47.706422
