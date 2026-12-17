@@ -1,0 +1,134 @@
+Feature,Importance
+toss_winner_Kolkata Knight Riders,0.03366339308634252
+team1_Mumbai Indians,0.02774399028492345
+team2_Kings XI Punjab,0.027147173998385947
+season_2007/08,0.026306415656442553
+toss_decision_field,0.026295847812592393
+season_2018,0.023343400879877952
+team1_Kolkata Knight Riders,0.023279960822959092
+team1_Rajasthan Royals,0.022989818401956283
+team2_Kolkata Knight Riders,0.02290011796982449
+season_2014,0.022027457822551926
+team2_Mumbai Indians,0.021939923738302256
+team2_Chennai Super Kings,0.021471055974369786
+team1_Royal Challengers Bangalore,0.0212132775184751
+toss_decision_bat,0.020533652148099074
+toss_winner_Mumbai Indians,0.019428768027389357
+toss_winner_Kings XI Punjab,0.019219329563909184
+season_2015,0.017933587368206143
+team2_Delhi Daredevils,0.0169858019567981
+toss_winner_Royal Challengers Bangalore,0.01675628746151056
+team2_Royal Challengers Bangalore,0.01672046794848793
+venue_M Chinnaswamy Stadium,0.016454408479215414
+team2_Sunrisers Hyderabad,0.014682249359332402
+team2_Deccan Chargers,0.013942300156018385
+toss_winner_Deccan Chargers,0.012777295539185819
+season_2012,0.012114697194585458
+"venue_MA Chidambaram Stadium, Chepauk, Chennai",0.011959683769040353
+team1_Delhi Daredevils,0.011955157422047847
+season_2021,0.011770833386853427
+team1_Delhi Capitals,0.011453626812048699
+season_2011,0.011113856626914356
+season_2009/10,0.01055657710369271
+venue_Punjab Cricket Association IS Bindra Stadium,0.010354578075679412
+toss_winner_Rajasthan Royals,0.009651806670128101
+team1_Pune Warriors,0.009560857342417926
+season_2016,0.009347759686097608
+"venue_Zayed Cricket Stadium, Abu Dhabi",0.009270992333700812
+team2_Rajasthan Royals,0.009241870943604923
+team1_Chennai Super Kings,0.009044094694337878
+"venue_Rajiv Gandhi International Stadium, Uppal",0.008951179828889632
+season_2013,0.008937589252472492
+"venue_MA Chidambaram Stadium, Chepauk",0.008913440284847505
+team1_Kings XI Punjab,0.008860030631210544
+venue_Sawai Mansingh Stadium,0.008838348060271818
+venue_Nehru Stadium,0.008688344726547382
+venue_Barabati Stadium,0.00862664050277528
+"venue_Arun Jaitley Stadium, Delhi",0.008206769626134218
+season_2017,0.008120378908880394
+venue_Sharjah Cricket Stadium,0.007924524747354675
+venue_Eden Gardens,0.007618357832952623
+team2_Lucknow Super Giants,0.007529428349897794
+team1_Deccan Chargers,0.0075210728047172435
+team2_Rising Pune Supergiant,0.007422834126154062
+"venue_Brabourne Stadium, Mumbai",0.007222162873758791
+toss_winner_Rising Pune Supergiant,0.007182281456463447
+season_2024,0.007069983409923975
+venue_Newlands,0.006892390690011197
+venue_Wankhede Stadium,0.006527200821508967
+venue_Maharashtra Cricket Association Stadium,0.006432478861784832
+venue_Arun Jaitley Stadium,0.00640257512746411
+toss_winner_Delhi Capitals,0.006148588028466421
+team2_Pune Warriors,0.00591302189356236
+venue_New Wanderers Stadium,0.005868981518324946
+"venue_Maharashtra Cricket Association Stadium, Pune",0.005680397369105196
+season_2019,0.005621702886756018
+venue_SuperSport Park,0.005575728282431597
+venue_Rajiv Gandhi International Stadium,0.005378163107069853
+venue_Kingsmead,0.005350130097280999
+"venue_Rajiv Gandhi International Stadium, Uppal, Hyderabad",0.005176855596197187
+toss_winner_Gujarat Titans,0.005092657877267957
+season_2022,0.005048887814800271
+toss_winner_Sunrisers Hyderabad,0.004840903542026126
+venue_Feroz Shah Kotla,0.004830407134276875
+toss_winner_Delhi Daredevils,0.004765947059332914
+venue_MA Chidambaram Stadium,0.004740494280799296
+team2_Punjab Kings,0.0047260689008104826
+season_2023,0.004581737251214418
+"venue_Wankhede Stadium, Mumbai",0.004560961699891719
+"venue_Barsapara Cricket Stadium, Guwahati",0.004046535086861982
+"venue_Dr DY Patil Sports Academy, Mumbai",0.003994897077515308
+team1_Gujarat Lions,0.0038566099591313217
+season_2009,0.0038150516621579247
+venue_M.Chinnaswamy Stadium,0.003726611055202504
+team1_Sunrisers Hyderabad,0.0036473570836015362
+toss_winner_Royal Challengers Bengaluru,0.0035709641322069514
+team1_Punjab Kings,0.003495914322392664
+venue_Subrata Roy Sahara Stadium,0.00345739056883062
+venue_Sheikh Zayed Stadium,0.003136620782519378
+"venue_Eden Gardens, Kolkata",0.0031276086991883167
+venue_De Beers Diamond Oval,0.0030732360611827733
+"venue_Narendra Modi Stadium, Ahmedabad",0.0029950217924406947
+venue_JSCA International Stadium Complex,0.0029579897088884226
+toss_winner_Gujarat Lions,0.00285328552770911
+venue_Saurashtra Cricket Association Stadium,0.00274396076891319
+team1_Royal Challengers Bengaluru,0.0025645625062283833
+"venue_Sawai Mansingh Stadium, Jaipur",0.0024837066436770253
+venue_Dr DY Patil Sports Academy,0.0023991068606652615
+toss_winner_Lucknow Super Giants,0.00236255022203427
+"venue_Himachal Pradesh Cricket Association Stadium, Dharamsala",0.002347821070902071
+venue_St George's Park,0.00234151318947259
+toss_winner_Chennai Super Kings,0.002139581707402905
+venue_Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0.002112849792063155
+team1_Gujarat Titans,0.002065897574461755
+toss_winner_Rising Pune Supergiants,0.0020579705766848927
+"venue_Sardar Patel Stadium, Motera",0.0020494548363675785
+"venue_Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",0.0019088716542567372
+season_2020/21,0.0018310698028869699
+"venue_M Chinnaswamy Stadium, Bengaluru",0.001708128028561209
+team2_Delhi Capitals,0.0016791464425881264
+team1_Lucknow Super Giants,0.001479109928426288
+"venue_Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",0.001027583574636962
+team1_Rising Pune Supergiant,0.0
+team1_Kochi Tuskers Kerala,0.0
+team2_Gujarat Lions,0.0
+team2_Kochi Tuskers Kerala,0.0
+team1_Rising Pune Supergiants,0.0
+team2_Rising Pune Supergiants,0.0
+team2_Royal Challengers Bengaluru,0.0
+venue_Buffalo Park,0.0
+venue_Brabourne Stadium,0.0
+toss_winner_Punjab Kings,0.0
+toss_winner_Pune Warriors,0.0
+toss_winner_Kochi Tuskers Kerala,0.0
+team2_Gujarat Titans,0.0
+venue_Dubai International Cricket Stadium,0.0
+venue_Holkar Cricket Stadium,0.0
+"venue_Punjab Cricket Association Stadium, Mohali",0.0
+"venue_Punjab Cricket Association IS Bindra Stadium, Mohali",0.0
+venue_OUTsurance Oval,0.0
+"venue_Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",0.0
+venue_Himachal Pradesh Cricket Association Stadium,0.0
+venue_Green Park,0.0
+"venue_Vidarbha Cricket Association Stadium, Jamtha",0.0
+venue_Shaheed Veer Narayan Singh International Stadium,0.0
